@@ -1,5 +1,5 @@
 {
-  "bankroll": -1099.0,
+  "bankroll": -1129.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -63,13 +63,13 @@
     "Guacharo Activo": {
       "ruleta": "Guacharo Activo",
       "candidatos": [
-        "52",
-        "44",
-        "57",
+        "42",
+        "20",
+        "58",
         "68",
-        "46"
+        "56"
       ],
-      "candidatos_str": "#52 PULPO [P:7/10], #44 CHIGÜIRE [P:7/10], #57 PATO [P:7/10], #68 JAGUAR [P:7/10], #46 PUMA [P:7/10]",
+      "candidatos_str": "#42 TUCÁN [P:7/10], #20 COCHINO [P:7/10], #58 HORMIGA [P:7/10], #68 JAGUAR [P:7/10], #56 TIBURÓN [P:7/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
@@ -78,29 +78,29 @@
       "peso_agente": 7,
       "peso_label": "P:7/10",
       "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#9 Águila (7:00 PM)",
-      "created_at": "2026-11-29 12:04:04 AM"
+      "last_salido_str": "#65 Araña (12:00 PM)",
+      "created_at": "2026-11-29 04:19:07 PM"
     },
     "Monje Millonario": {
       "ruleta": "Monje Millonario",
       "candidatos": [
-        "5",
         "71",
-        "46",
-        "2",
-        "6"
+        "60",
+        "28",
+        "49",
+        "56"
       ],
-      "candidatos_str": "#5 LEÓN [P:9/10], #71 GUACAMAYA [P:9/10], #46 PUMA [P:9/10], #2 TORO [P:9/10], #6 RANA [P:9/10]",
+      "candidatos_str": "#71 GUACAMAYA [P:8/10], #60 CAMALEÓN [P:8/10], #28 ZAMURO [P:8/10], #49 PEREZA [P:8/10], #56 TIBURÓN [P:8/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
       "posible_premio": 60.0,
       "payout": 60.0,
-      "peso_agente": 9,
-      "peso_label": "P:9/10",
-      "smart_label": "🎯 Canasta Rezagados [P:9/10]",
-      "last_salido_str": "#19 Chivo (7:05 PM)",
-      "created_at": "2026-11-29 12:04:04 AM"
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#35 Jirafa (12:05 PM)",
+      "created_at": "2026-11-29 04:19:07 PM"
     }
   },
   "effective_kelly": 0.1125,

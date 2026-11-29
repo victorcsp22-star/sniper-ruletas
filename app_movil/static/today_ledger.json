@@ -1,11 +1,90 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-11-29",
+      "hora": "8:00 AM",
+      "ruleta": "Guacharo Activo",
+      "candidatos": "#52 PULPO [P:7/10], #44 CHIGÜIRE [P:7/10], #57 PATO [P:7/10], #68 JAGUAR [P:7/10], #46 PUMA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[10] Tigre",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1104.0,
+      "emoji": "🦇"
+    },
+    {
+      "fecha": "2026-11-29",
+      "hora": "10:00 AM",
+      "ruleta": "Guacharo Activo",
+      "candidatos": "#55 OSO HORMIGUERO [P:7/10], #49 PEREZA [P:7/10], #43 MARIPOSA [P:7/10], #20 COCHINO [P:7/10], #57 PATO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[52] Pulpo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1109.0,
+      "emoji": "🦇"
+    },
+    {
+      "fecha": "2026-11-29",
+      "hora": "12:00 PM",
+      "ruleta": "Guacharo Activo",
+      "candidatos": "#22 CAMELLO [P:7/10], #23 CEBRA [P:7/10], #29 ELEFANTE [P:7/10], #60 CAMALEÓN [P:7/10], #43 MARIPOSA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[65] Araña",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1114.0,
+      "emoji": "🦇"
+    },
+    {
+      "fecha": "2026-11-29",
+      "hora": "8:05 AM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#5 LEÓN [P:9/10], #71 GUACAMAYA [P:9/10], #46 PUMA [P:9/10], #2 TORO [P:9/10], #6 RANA [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[20] Cochino",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1119.0,
+      "emoji": "🧘‍♂️"
+    },
+    {
+      "fecha": "2026-11-29",
+      "hora": "10:05 AM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#51 PELICANO [P:9/10], #15 ZORRO [P:9/10], #6 RANA [P:9/10], #45 GARZA [P:9/10], #74 TURPIAL [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[11] Gato",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1124.0,
+      "emoji": "🧘‍♂️"
+    },
+    {
+      "fecha": "2026-11-29",
+      "hora": "12:05 PM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#13 MONO [P:8/10], #69 CONEJO [P:8/10], #57 PATO [P:8/10], #8 RATÓN [P:8/10], #60 CAMALEÓN [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[35] Jirafa",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1129.0,
+      "emoji": "🧘‍♂️"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
+    "ops_today": 6,
     "wins_today": 0,
-    "inv_today": 0.0,
+    "inv_today": 30.0,
     "cob_today": 0.0,
-    "pnl_today": 0.0,
+    "pnl_today": -30.0,
     "win_rate_today": 0.0
   }
 }
