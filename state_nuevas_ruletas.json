@@ -1,5 +1,5 @@
 {
-  "bankroll": -1170.0,
+  "bankroll": -1163.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -64,40 +64,20 @@
       "ruleta": "Lotto Gato",
       "candidatos": [
         "11",
-        "6"
+        "2",
+        "24"
       ],
-      "candidatos_str": "#11 GATO [P:5/10], #6 RANA [P:5/10]",
-      "total_cands": 2,
+      "candidatos_str": "#11 GATO [P:8/10], #2 TORO [P:8/10], #24 IGUANA [P:8/10]",
+      "total_cands": 3,
       "stake_unit": 1.0,
-      "total_stake": 2.0,
+      "total_stake": 3.0,
       "posible_premio": 30.0,
       "payout": 30.0,
-      "peso_agente": 5,
-      "peso_label": "P:5/10",
-      "smart_label": "🎯 Canasta Rezagados [P:5/10]",
-      "last_salido_str": "#32 Ardilla (7:10 PM)",
-      "created_at": "2026-11-30 03:45:38 AM"
-    },
-    "Loto Chaima": {
-      "ruleta": "Loto Chaima",
-      "candidatos": [
-        "10",
-        "8",
-        "29",
-        "13",
-        "44"
-      ],
-      "candidatos_str": "#10 TIGRE [P:7/10], #8 RATÓN [P:7/10], #29 ELEFANTE [P:7/10], #13 MONO [P:7/10], #44 CHIGÜIRE [P:7/10]",
-      "total_cands": 5,
-      "stake_unit": 1.0,
-      "total_stake": 5.0,
-      "posible_premio": 60.0,
-      "payout": 60.0,
-      "peso_agente": 7,
-      "peso_label": "P:7/10",
-      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#52 Pulpo (7:00 PM)",
-      "created_at": "2026-11-30 03:45:38 AM"
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#22 Camello (10:10 AM)",
+      "created_at": "2026-11-30 02:35:49 PM"
     }
   },
   "effective_kelly": 0.1125,

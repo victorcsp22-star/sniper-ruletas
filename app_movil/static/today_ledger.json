@@ -1,11 +1,90 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-11-30",
+      "hora": "9:10 AM",
+      "ruleta": "Lotto Gato",
+      "candidatos": "#11 GATO [P:5/10], #6 RANA [P:5/10]",
+      "cands_count": 2,
+      "total_bet": 2.0,
+      "resultado": "[6] Rana",
+      "cobrado": 30.0,
+      "pnl": 28.0,
+      "saldo": -1142.0,
+      "emoji": "🐱"
+    },
+    {
+      "fecha": "2026-11-30",
+      "hora": "8:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#10 TIGRE [P:7/10], #8 RATÓN [P:7/10], #29 ELEFANTE [P:7/10], #13 MONO [P:7/10], #44 CHIGÜIRE [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[35] Jirafa",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1147.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-11-30",
+      "hora": "9:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#51 PELICANO [P:7/10], #54 GRILLO [P:7/10], #43 MARIPOSA [P:7/10], #45 GARZA [P:7/10], #49 PEREZA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[12] Caballo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1152.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-11-30",
+      "hora": "10:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#0 DELFÍN [P:5/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[28] Zamuro",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -1153.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-11-30",
+      "hora": "9:05 AM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#35 JIRAFA [P:7/10], #45 GARZA [P:7/10], #36 CULEBRA [P:7/10], #59 PANTERA [P:7/10], #58 HORMIGA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[6] Rana",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1158.0,
+      "emoji": "🧘‍♂️"
+    },
+    {
+      "fecha": "2026-11-30",
+      "hora": "10:05 AM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#20 COCHINO [P:7/10], #0 DELFÍN [P:7/10], #51 PELICANO [P:7/10], #57 PATO [P:7/10], #8 RATÓN [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[22] Camello",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1163.0,
+      "emoji": "🧘‍♂️"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
-    "wins_today": 0,
-    "inv_today": 0.0,
-    "cob_today": 0.0,
-    "pnl_today": 0.0,
-    "win_rate_today": 0.0
+    "ops_today": 6,
+    "wins_today": 1,
+    "inv_today": 23.0,
+    "cob_today": 30.0,
+    "pnl_today": 7.0,
+    "win_rate_today": 16.7
   }
 }
