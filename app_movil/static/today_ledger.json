@@ -38,14 +38,40 @@
       "pnl": -5.0,
       "saldo": -1177.0,
       "emoji": "🧘‍♂️"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "11:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#0 DELFÍN [P:7/10], #31 LAPA [P:7/10], #8 RATÓN [P:7/10], #37 TORTUGA [P:7/10], #54 GRILLO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[24] Iguana",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1182.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "11:05 AM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#23 CEBRA [P:7/10], #24 IGUANA [P:7/10], #39 LECHUZA [P:7/10], #55 OSO HORMIGUERO [P:7/10], #63 CANGREJO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[66] Lobo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1187.0,
+      "emoji": "🧘‍♂️"
     }
   ],
   "summary": {
-    "ops_today": 3,
+    "ops_today": 5,
     "wins_today": 0,
-    "inv_today": 15.0,
+    "inv_today": 25.0,
     "cob_today": 0.0,
-    "pnl_today": -15.0,
+    "pnl_today": -25.0,
     "win_rate_today": 0.0
   }
 }

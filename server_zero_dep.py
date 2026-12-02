@@ -54,7 +54,7 @@ LEDGER_PATH = os.path.join(ROOT_DIR, "ledger_nuevas_ruletas.csv")
 # Parámetros del sistema
 FIXED_STAKE_UNIT = 1.00
 DEFAULT_BANKROLL = 200.0
-QUARANTINE_MISSES = 20
+QUARANTINE_MISSES = 0
 
 RULETAS = {
     "Lotto Gato": {
@@ -63,7 +63,11 @@ RULETAS = {
         "lags": [18, 38, 14],
         "target_streaks": [1, 2, 5, 6],
         "wr_optimos": [1, 2, 5, 6],
-        "rec_w": 5,
+        "rec_w": 4,
+        "excl_today": True,
+        "excl_24h": False,
+        "dpd": 10,
+        "close_hora": "7:10 PM",
         "k_cap": 3,
         "anti_clustering": False,
         "blacklist": [],
@@ -76,13 +80,20 @@ RULETAS = {
         "file": os.path.join(ROOT_DIR, "loto_chaima.csv"),
         "title": "Loto Chaima",
         "lags": [49, 41, 35, 56, 61, 66, 71, 76],
-        "target_streaks": [0, 1, 2, 3],
-        "wr_optimos": [0, 1, 2, 3],
-        "rec_w": 6,
+        "wf_window": 1000,
+        "wf_pool": 150,
+        "wf_k_sel": 8,
+        "target_streaks": [0, 1, 2, 3, 4, 5, 6],
+        "wr_optimos": [0, 1, 2, 3, 4, 5, 6],
+        "rec_w": 4,
+        "excl_today": True,
+        "excl_24h": True,
+        "dpd": 12,
+        "close_hora": "7:00 PM",
         "k_cap": 5,
         "anti_clustering": False,
         "blacklist": [],
-        "markov_snipers": {"48": "0", "55": "0", "12": "0"},
+        "markov_snipers": {"49": "15", "26": "6", "17": "42", "11": "52", "47": "53", "55": "0"},
         "mirror_pairs": {},
         "payout": 60.0,
         "emoji": "🏹"
@@ -90,14 +101,21 @@ RULETAS = {
     "Guacharo Activo": {
         "file": os.path.join(ROOT_DIR, "data_vz", "guacharo_activo_2anios.csv"),
         "title": "Guacharo",
-        "lags": [31, 54, 41, 38, 43, 48, 53, 58],
-        "target_streaks": [1, 3, 4, 6, 8, 9],
-        "wr_optimos": [1, 3, 4, 6, 8, 9],
-        "rec_w": 8,
+        "lags": [25, 15, 63, 41, 21, 27, 14, 58],
+        "wf_window": 1000,
+        "wf_pool": 150,
+        "wf_k_sel": 8,
+        "target_streaks": [1, 2, 3, 4, 6, 7, 8, 9],
+        "wr_optimos": [1, 2, 3, 4, 6, 7, 8, 9],
+        "rec_w": 4,
+        "excl_today": True,
+        "excl_24h": True,
+        "dpd": 12,
+        "close_hora": "7:00 PM",
         "k_cap": 5,
         "anti_clustering": False,
         "blacklist": ["75"],
-        "markov_snipers": {"21": "0", "8": "67", "29": "2"},
+        "markov_snipers": {"8": "67", "48": "33", "29": "2", "16": "39", "11": "63", "37": "15"},
         "mirror_pairs": {},
         "payout": 60.0,
         "emoji": "🦇"
@@ -108,7 +126,11 @@ RULETAS = {
         "lags": [35, 9, 20, 42, 47, 52, 57, 62],
         "target_streaks": [1, 2, 4, 7, 9, 10],
         "wr_optimos": [1, 2, 4, 7, 9, 10],
-        "rec_w": 6,
+        "rec_w": 4,
+        "excl_today": True,
+        "excl_24h": False,
+        "dpd": 10,
+        "close_hora": "7:40 PM",
         "k_cap": 5,
         "anti_clustering": False,
         "blacklist": ["11"],
@@ -121,9 +143,13 @@ RULETAS = {
         "file": os.path.join(ROOT_DIR, "monje_millonario.csv"),
         "title": "Monje Millonario",
         "lags": [24, 42, 48, 31, 36, 41, 46, 51],
-        "target_streaks": [1, 2, 4, 6, 7, 10],
-        "wr_optimos": [1, 2, 4, 6, 7, 10],
-        "rec_w": 6,
+        "target_streaks": [0, 1, 2, 3, 4, 6, 7, 10],
+        "wr_optimos": [0, 1, 2, 3, 4, 6, 7, 10],
+        "rec_w": 4,
+        "excl_today": True,
+        "excl_24h": True,
+        "dpd": 12,
+        "close_hora": "7:05 PM",
         "k_cap": 5,
         "anti_clustering": False,
         "blacklist": ["75"],
@@ -136,9 +162,13 @@ RULETAS = {
         "file": os.path.join(ROOT_DIR, "granja_millonaria_granjazo.csv"),
         "title": "Granjazo",
         "lags": [45, 26, 15],
-        "target_streaks": [1, 3],
-        "wr_optimos": [1, 3],
-        "rec_w": 6,
+        "target_streaks": [0, 1, 2, 3],
+        "wr_optimos": [0, 1, 2, 3],
+        "rec_w": 4,
+        "excl_today": True,
+        "excl_24h": False,
+        "dpd": 10,
+        "close_hora": "8:30 PM",
         "k_cap": 5,
         "anti_clustering": False,
         "blacklist": [],
@@ -261,6 +291,19 @@ def calcular_peso_agente_pure(r_name, streak, trigger_miss):
     return total, f"P:{total}/10"
 
 
+def _select_lag_candidates(nums, idx, active_lags, excl_set, k_cap):
+    """Selecciona candidatos únicos por prioridad de lags excluyendo filtros activos."""
+    cands = []
+    for l in active_lags:
+        if idx >= l:
+            x = nums[idx - l]
+            if x not in excl_set and x not in cands:
+                cands.append(x)
+                if k_cap and len(cands) == k_cap:
+                    break
+    return cands
+
+
 def get_current_streaks(r_name):
     cfg = RULETAS[r_name]
     fpath = get_ruleta_filepath(r_name)
@@ -271,12 +314,23 @@ def get_current_streaks(r_name):
     nums = [r["numero"] for r in rows]
     animals = {r["numero"]: r["animal"] for r in rows}
     dates = [r["fecha"] for r in rows]
+    N = len(nums)
 
     lags = cfg["lags"]
     rec_w = cfg["rec_w"]
+    excl_today = cfg.get("excl_today", False)
+    excl_24h = cfg.get("excl_24h", False)
+    dpd = cfg.get("dpd", 12)
+    k_cap = cfg.get("k_cap", 0)
     use_anti = cfg["anti_clustering"]
     blacklist = set(cfg["blacklist"])
     target_streaks = cfg.get("target_streaks", [1])
+
+    wf_window = cfg.get("wf_window", 0)
+    wf_pool = cfg.get("wf_pool", 150)
+    wf_k_sel = cfg.get("wf_k_sel", 8)
+    wf_hits = [0] * (wf_pool + 1) if wf_window else None
+    active_lags = list(lags)
 
     streak = 0
     trigger_misses = 0
@@ -284,8 +338,25 @@ def get_current_streaks(r_name):
     seen_today = set()
     prev_was_repeat = False
 
-    min_k = max(max(lags), rec_w) + 1
-    for i in range(min_k, len(nums)):
+    min_k = max(max(lags) if lags else 0, rec_w, dpd if excl_24h else 0, 65) + 1
+    if wf_window:
+        min_k = max(min_k, 160)
+
+    for i in range(N):
+        if wf_hits is not None and i > 0:
+            prev_i = i - 1
+            prev_val = nums[prev_i]
+            max_add = min(wf_pool, prev_i)
+            for L in range(1, max_add + 1):
+                if prev_val == nums[prev_i - L]:
+                    wf_hits[L] += 1
+            if i > wf_window:
+                base_out = prev_i - wf_window
+                for L in range(1, wf_pool + 1):
+                    j_out = base_out + L
+                    if j_out >= L and nums[j_out] == nums[j_out - L]:
+                        wf_hits[L] -= 1
+
         actual = nums[i]
         d = dates[i]
 
@@ -293,56 +364,87 @@ def get_current_streaks(r_name):
             cur_d = d
             seen_today = set()
             prev_was_repeat = False
+            if wf_hits is not None and i >= 200:
+                w_start = max(0, i - wf_window)
+                w_len = i - w_start
+                m_l = min(wf_pool, w_len - 20)
+                if m_l >= 10:
+                    scores = [(-wf_hits[L] / max(1, i - (w_start + L)), L) for L in range(1, m_l + 1)]
+                    scores.sort()
+                    active_lags = [L for _, L in scores[:wf_k_sel]]
 
-        rec_set = set(nums[i - rec_w : i])
-        raw_cands = [nums[i - l] for l in lags if i - l >= 0]
-        cands_lag = sorted(list((set(raw_cands) - rec_set) - blacklist))
-        k_cap = cfg.get("k_cap", 0)
-        if k_cap and len(cands_lag) > k_cap:
-            ord_c = []
-            for c in raw_cands:
-                if c in cands_lag and c not in ord_c:
-                    ord_c.append(c)
-                    if len(ord_c) == k_cap:
-                        break
-            cands_lag = ord_c
-        skip_anti = bool(use_anti and prev_was_repeat)
+        if i >= min_k:
+            excl_set = set(nums[max(0, i - rec_w) : i]) | blacklist
+            if excl_today:
+                excl_set |= seen_today
+            if excl_24h and i >= dpd:
+                excl_set.add(nums[i - dpd])
 
-        if cands_lag and not skip_anti:
-            hit = (actual in cands_lag)
-            if streak in target_streaks:
-                trigger_misses = 0 if hit else trigger_misses + 1
-            streak = 0 if hit else streak + 1
-        elif cands_lag and skip_anti:
-            hit = (actual in cands_lag)
-            streak = 0 if hit else streak + 1
-            if streak in target_streaks:
-                trigger_misses += 1
+            cands_lag = _select_lag_candidates(nums, i, active_lags, excl_set, k_cap)
+            skip_anti = bool(use_anti and prev_was_repeat)
+
+            if cands_lag and not skip_anti:
+                hit = (actual in cands_lag)
+                if streak in target_streaks:
+                    trigger_misses = 0 if hit else trigger_misses + 1
+                streak = 0 if hit else streak + 1
+            elif cands_lag and skip_anti:
+                hit = (actual in cands_lag)
+                streak = 0 if hit else streak + 1
+                if streak in target_streaks:
+                    trigger_misses += 1
 
         is_rep = (actual in seen_today)
         seen_today.add(actual)
         prev_was_repeat = is_rep
 
-    # Determinar candidatos próximos
-    rec_set_now = set(nums[-rec_w:])
-    raw_now = [nums[-l] for l in lags if len(nums) >= l]
-    cands_lag_now = sorted(list((set(raw_now) - rec_set_now) - blacklist))
-    k_cap = cfg.get("k_cap", 0)
-    if k_cap and len(cands_lag_now) > k_cap:
-        ord_c = []
-        for c in raw_now:
-            if c in cands_lag_now and c not in ord_c:
-                ord_c.append(c)
-                if len(ord_c) == k_cap:
-                    break
-        cands_lag_now = ord_c
-    
-    # Comprobar AntiCluster hoy
+    # Actualizar ventana deslizante hasta N y detectar si el próximo sorteo pertenece al día en curso o mañana
+    if wf_hits is not None and N > 0:
+        prev_i = N - 1
+        prev_val = nums[prev_i]
+        max_add = min(wf_pool, prev_i)
+        for L in range(1, max_add + 1):
+            if prev_val == nums[prev_i - L]:
+                wf_hits[L] += 1
+        if N > wf_window:
+            base_out = prev_i - wf_window
+            for L in range(1, wf_pool + 1):
+                j_out = base_out + L
+                if j_out >= L and nums[j_out] == nums[j_out - L]:
+                    wf_hits[L] -= 1
+
     last_date = dates[-1] if dates else ""
-    day_nums = [nums[j] for j in range(len(nums)) if dates[j] == last_date]
+    last_row = rows[-1]
+    today_str = datetime.date.today().strftime("%Y-%m-%d")
+    close_min = parse_hora_to_minutes(cfg.get("close_hora", "7:00 PM"))
+    last_min = parse_hora_to_minutes(last_row.get("hora", ""))
+    next_is_new_day = (last_date < today_str) or (last_min >= close_min)
+
+    if next_is_new_day:
+        seen_today_now = set()
+        if wf_hits is not None and N >= 200:
+            w_start = max(0, N - wf_window)
+            w_len = N - w_start
+            m_l = min(wf_pool, w_len - 20)
+            if m_l >= 10:
+                scores = [(-wf_hits[L] / max(1, N - (w_start + L)), L) for L in range(1, m_l + 1)]
+                scores.sort()
+                active_lags = [L for _, L in scores[:wf_k_sel]]
+    else:
+        seen_today_now = set(seen_today)
+
+    excl_now = set(nums[-rec_w:]) | blacklist
+    if excl_today:
+        excl_now |= seen_today_now
+    if excl_24h and N >= dpd:
+        excl_now.add(nums[-dpd])
+
+    cands_lag_now = _select_lag_candidates(nums, N, active_lags, excl_now, k_cap)
+
+    # Comprobar AntiCluster hoy
+    day_nums = [nums[j] for j in range(N) if dates[j] == last_date]
     is_anti_blocked = bool(use_anti and len(day_nums) >= 2 and day_nums[-1] in day_nums[:-1])
 
-    last_row = rows[-1]
     last_str = f"#{last_row['numero']} {last_row['animal']} ({last_row['hora']})"
     last_num_str = str(last_row["numero"]).strip()
 
@@ -354,7 +456,7 @@ def get_current_streaks(r_name):
 
     if last_num_str in markov_snipers:
         target_num = str(markov_snipers[last_num_str]).strip()
-        if target_num not in rec_set_now and target_num not in blacklist:
+        if target_num not in excl_now:
             is_markov = True
             cands = [target_num]
             anim_name = ANIMALS_MASTER.get(target_num, animals.get(target_num, "OBJETIVO"))
@@ -364,7 +466,7 @@ def get_current_streaks(r_name):
             cands_formatted = [{"numero": c, "animal": ANIMALS_MASTER.get(c, animals.get(c, ""))} for c in cands]
     elif last_num_str in mirror_pairs and not cands_lag_now:
         target_num = str(mirror_pairs[last_num_str]).strip()
-        if target_num not in rec_set_now and target_num not in blacklist:
+        if target_num not in excl_now:
             is_mirror = True
             cands = [target_num]
             anim_name = ANIMALS_MASTER.get(target_num, animals.get(target_num, "ESPEJO"))
@@ -381,6 +483,7 @@ def get_current_streaks(r_name):
         "is_markov": is_markov,
         "is_mirror": is_mirror,
         "is_anti_blocked": is_anti_blocked,
+        "active_lags": active_lags,
         "last_str": last_str,
         "last_num": last_row["numero"],
         "last_animal": last_row["animal"],

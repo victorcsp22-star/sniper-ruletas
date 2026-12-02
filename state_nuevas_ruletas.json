@@ -1,5 +1,5 @@
 {
-  "bankroll": -1177.0,
+  "bankroll": -1187.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -60,26 +60,47 @@
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
   "pending_bets": {
-    "Loto Chaima": {
-      "ruleta": "Loto Chaima",
+    "Guacharo Activo": {
+      "ruleta": "Guacharo Activo",
       "candidatos": [
-        "0",
-        "31",
-        "8",
-        "37",
-        "54"
+        "63",
+        "17",
+        "23",
+        "73",
+        "49"
       ],
-      "candidatos_str": "#0 DELFÍN [P:7/10], #31 LAPA [P:7/10], #8 RATÓN [P:7/10], #37 TORTUGA [P:7/10], #54 GRILLO [P:7/10]",
+      "candidatos_str": "#63 CANGREJO [P:8/10], #17 PAVO [P:8/10], #23 CEBRA [P:8/10], #73 HIPOPÓTAMO [P:8/10], #49 PEREZA [P:8/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
       "posible_premio": 60.0,
       "payout": 60.0,
-      "peso_agente": 7,
-      "peso_label": "P:7/10",
-      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#23 Cebra (10:00 AM)",
-      "created_at": "2026-12-02 10:24:22 AM"
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#20 Cochino (11:00 AM)",
+      "created_at": "2026-12-02 11:16:29 AM"
+    },
+    "Gatazo": {
+      "ruleta": "Gatazo",
+      "candidatos": [
+        "54",
+        "38",
+        "31",
+        "17",
+        "60"
+      ],
+      "candidatos_str": "#54 GRILLO [P:8/10], #38 BÚFALO [P:8/10], #31 LAPA [P:8/10], #17 PAVO [P:8/10], #60 CAMALEÓN [P:8/10]",
+      "total_cands": 5,
+      "stake_unit": 1.0,
+      "total_stake": 5.0,
+      "posible_premio": 60.0,
+      "payout": 60.0,
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#27 Perro (10:40 AM)",
+      "created_at": "2026-12-02 11:16:30 AM"
     }
   },
   "effective_kelly": 0.1125,

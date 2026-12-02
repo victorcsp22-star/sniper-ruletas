@@ -33,7 +33,7 @@ def run():
         st, miss, info = s.get_current_streaks(r_name)
         cfg = s.RULETAS[r_name]
         target = cfg.get('target_streaks', [1])
-        is_act = (st in target) and not info.get('is_anti_blocked', False) and len(info.get('cands', [])) > 0
+        is_act = (st in target or info.get('is_markov', False)) and not info.get('is_anti_blocked', False) and len(info.get('cands', [])) > 0
         radar[r_name] = {
             'title': cfg['title'],
             'emoji': cfg['emoji'],
