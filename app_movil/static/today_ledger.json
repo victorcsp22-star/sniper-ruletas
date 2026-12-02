@@ -64,14 +64,105 @@
       "pnl": -5.0,
       "saldo": -1187.0,
       "emoji": "🧘‍♂️"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "12:00 PM",
+      "ruleta": "Guacharo Activo",
+      "candidatos": "#63 CANGREJO [P:8/10], #17 PAVO [P:8/10], #23 CEBRA [P:8/10], #73 HIPOPÓTAMO [P:8/10], #49 PEREZA [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[16] Oso",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1192.0,
+      "emoji": "🦇"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "1:00 PM",
+      "ruleta": "Guacharo Activo",
+      "candidatos": "#55 OSO HORMIGUERO [P:7/10], #12 CABALLO [P:7/10], #49 PEREZA [P:7/10], #42 TUCÁN [P:7/10], #48 PUERCOESPÍN [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[8] Ratón",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1197.0,
+      "emoji": "🦇"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "2:00 PM",
+      "ruleta": "Guacharo Activo",
+      "candidatos": "#67 AVESTRUZ [P:7/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[48] Puercoespín",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -1198.0,
+      "emoji": "🦇"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "11:40 AM",
+      "ruleta": "Gatazo",
+      "candidatos": "#54 GRILLO [P:8/10], #38 BÚFALO [P:8/10], #31 LAPA [P:8/10], #17 PAVO [P:8/10], #60 CAMALEÓN [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[15] Zorro",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1203.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "12:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#71 GUACAMAYA [P:8/10], #48 PUERCOESPÍN [P:8/10], #54 GRILLO [P:8/10], #10 TIGRE [P:8/10], #52 PULPO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[71] Guacamaya",
+      "cobrado": 60.0,
+      "pnl": 55.0,
+      "saldo": -1148.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "1:05 PM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#9 ÁGUILA [P:7/10], #19 CHIVO [P:7/10], #40 AVISPA [P:7/10], #24 IGUANA [P:7/10], #46 PUMA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[73] Hipopótamo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1153.0,
+      "emoji": "🧘‍♂️"
+    },
+    {
+      "fecha": "2026-12-02",
+      "hora": "2:05 PM",
+      "ruleta": "Monje Millonario",
+      "candidatos": "#58 HORMIGA [P:7/10], #20 COCHINO [P:7/10], #3 CIEMPIÉS [P:7/10], #74 TURPIAL [P:7/10], #59 PANTERA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[1] Carnero",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1158.0,
+      "emoji": "🧘‍♂️"
     }
   ],
   "summary": {
-    "ops_today": 5,
-    "wins_today": 0,
-    "inv_today": 25.0,
-    "cob_today": 0.0,
-    "pnl_today": -25.0,
-    "win_rate_today": 0.0
+    "ops_today": 12,
+    "wins_today": 1,
+    "inv_today": 56.0,
+    "cob_today": 60.0,
+    "pnl_today": 4.0,
+    "win_rate_today": 8.3
   }
 }
