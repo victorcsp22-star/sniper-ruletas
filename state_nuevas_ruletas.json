@@ -1,5 +1,5 @@
 {
-  "bankroll": -1181.0,
+  "bankroll": -1162.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -60,16 +60,35 @@
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
   "pending_bets": {
+    "Lotto Gato": {
+      "ruleta": "Lotto Gato",
+      "candidatos": [
+        "26",
+        "17",
+        "13"
+      ],
+      "candidatos_str": "#26 VACA [P:6/10], #17 PAVO [P:6/10], #13 MONO [P:6/10]",
+      "total_cands": 3,
+      "stake_unit": 1.0,
+      "total_stake": 3.0,
+      "posible_premio": 30.0,
+      "payout": 30.0,
+      "peso_agente": 6,
+      "peso_label": "P:6/10",
+      "smart_label": "🎯 Canasta Rezagados [P:6/10]",
+      "last_salido_str": "#28 Zamuro (7:10 PM)",
+      "created_at": "2026-12-04 10:10:15 AM"
+    },
     "Loto Chaima": {
       "ruleta": "Loto Chaima",
       "candidatos": [
-        "8",
-        "4",
+        "3",
+        "9",
+        "44",
         "46",
-        "23",
-        "14"
+        "43"
       ],
-      "candidatos_str": "#8 RATÓN [P:7/10], #4 ALACRÁN [P:7/10], #46 PUMA [P:7/10], #23 CEBRA [P:7/10], #14 PALOMA [P:7/10]",
+      "candidatos_str": "#3 CIEMPIÉS [P:7/10], #9 ÁGUILA [P:7/10], #44 CHIGÜIRE [P:7/10], #46 PUMA [P:7/10], #43 MARIPOSA [P:7/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
@@ -78,50 +97,29 @@
       "peso_agente": 7,
       "peso_label": "P:7/10",
       "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#21 Gallo (3:00 PM)",
-      "created_at": "2026-12-03 07:57:24 PM"
-    },
-    "Guacharo Activo": {
-      "ruleta": "Guacharo Activo",
-      "candidatos": [
-        "15",
-        "31",
-        "56",
-        "59",
-        "24"
-      ],
-      "candidatos_str": "#15 ZORRO [P:8/10], #31 LAPA [P:8/10], #56 TIBURÓN [P:8/10], #59 PANTERA [P:8/10], #24 IGUANA [P:8/10]",
-      "total_cands": 5,
-      "stake_unit": 1.0,
-      "total_stake": 5.0,
-      "posible_premio": 60.0,
-      "payout": 60.0,
-      "peso_agente": 8,
-      "peso_label": "P:8/10",
-      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
-      "last_salido_str": "#45 Garza (3:00 PM)",
-      "created_at": "2026-12-03 07:57:25 PM"
+      "last_salido_str": "#48 Puercoespín (7:00 PM)",
+      "created_at": "2026-12-04 10:10:16 AM"
     },
     "Gatazo": {
       "ruleta": "Gatazo",
       "candidatos": [
-        "48",
-        "69",
-        "4",
-        "26",
-        "3"
+        "14",
+        "31",
+        "24",
+        "40",
+        "51"
       ],
-      "candidatos_str": "#48 PUERCOESPÍN [P:8/10], #69 CONEJO [P:8/10], #4 ALACRÁN [P:8/10], #26 VACA [P:8/10], #3 CIEMPIÉS [P:8/10]",
+      "candidatos_str": "#14 PALOMA [P:10/10], #31 LAPA [P:10/10], #24 IGUANA [P:10/10], #40 AVISPA [P:10/10], #51 PELICANO [P:10/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
       "posible_premio": 60.0,
       "payout": 60.0,
-      "peso_agente": 8,
-      "peso_label": "P:8/10",
-      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
-      "last_salido_str": "#65 Araña (3:40 PM)",
-      "created_at": "2026-12-03 07:57:25 PM"
+      "peso_agente": 10,
+      "peso_label": "P:10/10",
+      "smart_label": "🎯 Canasta Rezagados [P:10/10]",
+      "last_salido_str": "#43 Mariposa (7:40 PM)",
+      "created_at": "2026-12-04 10:10:16 AM"
     }
   },
   "effective_kelly": 0.1125,

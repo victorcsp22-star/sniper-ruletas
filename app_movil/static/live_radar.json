@@ -9,24 +9,24 @@
       5,
       6
     ],
-    "racha": 24,
+    "racha": 1,
     "misses": 4,
-    "is_active": false,
+    "is_active": true,
     "candidatos": [
-      {
-        "numero": "14",
-        "animal": "PALOMA"
-      },
-      {
-        "numero": "12",
-        "animal": "CABALLO"
-      },
       {
         "numero": "26",
         "animal": "VACA"
+      },
+      {
+        "numero": "17",
+        "animal": "PAVO"
+      },
+      {
+        "numero": "13",
+        "animal": "MONO"
       }
     ],
-    "ultimo_str": "#7 Perico (3:10 PM)"
+    "ultimo_str": "#28 Zamuro (7:10 PM)"
   },
   "Loto Chaima": {
     "title": "Loto Chaima",
@@ -41,32 +41,32 @@
       5,
       6
     ],
-    "racha": 6,
-    "misses": 13,
+    "racha": 2,
+    "misses": 16,
     "is_active": true,
     "candidatos": [
       {
-        "numero": "8",
-        "animal": "RATÓN"
+        "numero": "3",
+        "animal": "CIEMPIÉS"
       },
       {
-        "numero": "4",
-        "animal": "ALACRÁN"
+        "numero": "9",
+        "animal": "ÁGUILA"
+      },
+      {
+        "numero": "44",
+        "animal": "CHIGÜIRE"
       },
       {
         "numero": "46",
         "animal": "PUMA"
       },
       {
-        "numero": "23",
-        "animal": "CEBRA"
-      },
-      {
-        "numero": "14",
-        "animal": "PALOMA"
+        "numero": "43",
+        "animal": "MARIPOSA"
       }
     ],
-    "ultimo_str": "#21 Gallo (3:00 PM)"
+    "ultimo_str": "#48 Puercoespín (7:00 PM)"
   },
   "Guacharo Activo": {
     "title": "Guacharo",
@@ -82,32 +82,32 @@
       8,
       9
     ],
-    "racha": 7,
-    "misses": 5,
-    "is_active": true,
+    "racha": 12,
+    "misses": 8,
+    "is_active": false,
     "candidatos": [
       {
-        "numero": "15",
-        "animal": "ZORRO"
+        "numero": "16",
+        "animal": "OSO"
       },
       {
-        "numero": "31",
-        "animal": "LAPA"
+        "numero": "51",
+        "animal": "PELICANO"
       },
       {
-        "numero": "56",
-        "animal": "TIBURÓN"
+        "numero": "41",
+        "animal": "CANGURO"
       },
       {
-        "numero": "59",
-        "animal": "PANTERA"
+        "numero": "68",
+        "animal": "JAGUAR"
       },
       {
-        "numero": "24",
-        "animal": "IGUANA"
+        "numero": "60",
+        "animal": "CAMALEÓN"
       }
     ],
-    "ultimo_str": "#45 Garza (3:00 PM)"
+    "ultimo_str": "#10 Tigre (7:00 PM)"
   },
   "Gatazo": {
     "title": "Gatazo",
@@ -121,32 +121,32 @@
       9,
       10
     ],
-    "racha": 7,
-    "misses": 3,
+    "racha": 1,
+    "misses": 0,
     "is_active": true,
     "candidatos": [
       {
-        "numero": "48",
-        "animal": "PUERCOESPÍN"
+        "numero": "14",
+        "animal": "PALOMA"
       },
       {
-        "numero": "69",
-        "animal": "CONEJO"
+        "numero": "31",
+        "animal": "LAPA"
       },
       {
-        "numero": "4",
-        "animal": "ALACRÁN"
+        "numero": "24",
+        "animal": "IGUANA"
       },
       {
-        "numero": "26",
-        "animal": "VACA"
+        "numero": "40",
+        "animal": "AVISPA"
       },
       {
-        "numero": "3",
-        "animal": "CIEMPIÉS"
+        "numero": "51",
+        "animal": "PELICANO"
       }
     ],
-    "ultimo_str": "#65 Araña (3:40 PM)"
+    "ultimo_str": "#43 Mariposa (7:40 PM)"
   },
   "Monje Millonario": {
     "title": "Monje Millonario",
@@ -162,32 +162,32 @@
       7,
       10
     ],
-    "racha": 16,
+    "racha": 20,
     "misses": 31,
     "is_active": false,
     "candidatos": [
       {
-        "numero": "7",
-        "animal": "PERICO"
+        "numero": "49",
+        "animal": "PEREZA"
       },
       {
-        "numero": "63",
-        "animal": "CANGREJO"
+        "numero": "6",
+        "animal": "RANA"
       },
       {
-        "numero": "45",
-        "animal": "GARZA"
+        "numero": "10",
+        "animal": "TIGRE"
       },
       {
-        "numero": "23",
-        "animal": "CEBRA"
+        "numero": "74",
+        "animal": "TURPIAL"
       },
       {
-        "numero": "24",
-        "animal": "IGUANA"
+        "numero": "66",
+        "animal": "LOBO"
       }
     ],
-    "ultimo_str": "#28 Zamuro (3:05 PM)"
+    "ultimo_str": "#40 Avispa (7:05 PM)"
   },
   "Granja Millonaria - Granjazo": {
     "title": "Granjazo",
@@ -199,23 +199,23 @@
       2,
       3
     ],
-    "racha": 17,
+    "racha": 22,
     "misses": 24,
     "is_active": false,
     "candidatos": [
       {
-        "numero": "34",
-        "animal": "VENADO"
+        "numero": "69",
+        "animal": "CONEJO"
       },
       {
-        "numero": "60",
-        "animal": "CAMALEÓN"
+        "numero": "64",
+        "animal": "GAVILÁN"
       },
       {
-        "numero": "59",
-        "animal": "PANTERA"
+        "numero": "71",
+        "animal": "GUACAMAYA"
       }
     ],
-    "ultimo_str": "#17 Pavo (1:30 PM)"
+    "ultimo_str": "#74 Escarabajo (8:30 PM)"
   }
 }
