@@ -1,5 +1,5 @@
 {
-  "bankroll": -1041.0,
+  "bankroll": -1112.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -60,68 +60,26 @@
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
   "pending_bets": {
-    "Loto Chaima": {
-      "ruleta": "Loto Chaima",
-      "candidatos": [
-        "45",
-        "49",
-        "37",
-        "43",
-        "52"
-      ],
-      "candidatos_str": "#45 GARZA [P:10/10], #49 PEREZA [P:10/10], #37 TORTUGA [P:10/10], #43 MARIPOSA [P:10/10], #52 PULPO [P:10/10]",
-      "total_cands": 5,
-      "stake_unit": 1.0,
-      "total_stake": 5.0,
-      "posible_premio": 60.0,
-      "payout": 60.0,
-      "peso_agente": 10,
-      "peso_label": "P:10/10",
-      "smart_label": "🎯 Canasta Rezagados [P:10/10]",
-      "last_salido_str": "#36 Culebra (7:00 PM)",
-      "created_at": "2026-12-05 01:44:28 AM"
-    },
-    "Guacharo Activo": {
-      "ruleta": "Guacharo Activo",
-      "candidatos": [
-        "34",
-        "67",
-        "42",
-        "69",
-        "12"
-      ],
-      "candidatos_str": "#34 VENADO [P:9/10], #67 AVESTRUZ [P:9/10], #42 TUCÁN [P:9/10], #69 CONEJO [P:9/10], #12 CABALLO [P:9/10]",
-      "total_cands": 5,
-      "stake_unit": 1.0,
-      "total_stake": 5.0,
-      "posible_premio": 60.0,
-      "payout": 60.0,
-      "peso_agente": 9,
-      "peso_label": "P:9/10",
-      "smart_label": "🎯 Canasta Rezagados [P:9/10]",
-      "last_salido_str": "#00 Ballena (7:00 PM)",
-      "created_at": "2026-12-05 01:44:29 AM"
-    },
     "Gatazo": {
       "ruleta": "Gatazo",
       "candidatos": [
-        "2",
-        "26",
-        "54",
+        "24",
+        "5",
+        "65",
         "67",
         "40"
       ],
-      "candidatos_str": "#2 TORO [P:8/10], #26 VACA [P:8/10], #54 GRILLO [P:8/10], #67 AVESTRUZ [P:8/10], #40 AVISPA [P:8/10]",
+      "candidatos_str": "#24 IGUANA [P:7/10], #5 LEÓN [P:7/10], #65 ARAÑA [P:7/10], #67 AVESTRUZ [P:7/10], #40 AVISPA [P:7/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
       "posible_premio": 60.0,
       "payout": 60.0,
-      "peso_agente": 8,
-      "peso_label": "P:8/10",
-      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
-      "last_salido_str": "#50 Canario (7:40 PM)",
-      "created_at": "2026-12-05 01:44:29 AM"
+      "peso_agente": 7,
+      "peso_label": "P:7/10",
+      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
+      "last_salido_str": "#1 Carnero (1:40 PM)",
+      "created_at": "2026-12-05 06:29:37 PM"
     }
   },
   "effective_kelly": 0.1125,
