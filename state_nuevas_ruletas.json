@@ -59,7 +59,48 @@
     "Loto Chaima": "2026-11-10 6:00 PM",
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
-  "pending_bets": {},
+  "pending_bets": {
+    "Loto Chaima": {
+      "ruleta": "Loto Chaima",
+      "candidatos": [
+        "14",
+        "44",
+        "12",
+        "25",
+        "46"
+      ],
+      "candidatos_str": "#14 PALOMA [P:7/10], #44 CHIGÜIRE [P:7/10], #12 CABALLO [P:7/10], #25 GALLINA [P:7/10], #46 PUMA [P:7/10]",
+      "total_cands": 5,
+      "stake_unit": 1.0,
+      "total_stake": 5.0,
+      "posible_premio": 60.0,
+      "payout": 60.0,
+      "peso_agente": 7,
+      "peso_label": "P:7/10",
+      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
+      "last_salido_str": "#18 Burro (12:00 PM)",
+      "created_at": "2026-12-06 05:01:20 PM"
+    },
+    "Granja Millonaria - Granjazo": {
+      "ruleta": "Granja Millonaria - Granjazo",
+      "candidatos": [
+        "31",
+        "60",
+        "59"
+      ],
+      "candidatos_str": "#31 LAPA [P:7/10], #60 CAMALEÓN [P:7/10], #59 PANTERA [P:7/10]",
+      "total_cands": 3,
+      "stake_unit": 1.0,
+      "total_stake": 3.0,
+      "posible_premio": 60.0,
+      "payout": 60.0,
+      "peso_agente": 7,
+      "peso_label": "P:7/10",
+      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
+      "last_salido_str": "#9 Águila (12:30 PM)",
+      "created_at": "2026-12-06 05:01:21 PM"
+    }
+  },
   "effective_kelly": 0.1125,
   "damping": 0.15,
   "cycle_elapsed_days": 1.4634480404513888,
