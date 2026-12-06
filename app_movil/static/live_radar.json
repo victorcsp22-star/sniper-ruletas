@@ -195,23 +195,19 @@
       2,
       3
     ],
-    "racha": 41,
+    "racha": 42,
     "misses": 24,
     "is_active": false,
     "candidatos": [
       {
-        "numero": "64",
-        "animal": "GAVILÁN"
+        "numero": "36",
+        "animal": "CULEBRA"
       },
       {
-        "numero": "31",
-        "animal": "LAPA"
-      },
-      {
-        "numero": "19",
-        "animal": "CHIVO"
+        "numero": "72",
+        "animal": "GORILA"
       }
     ],
-    "ultimo_str": "#46 Lobo (7:30 PM)"
+    "ultimo_str": "#15 Zorro (8:30 PM)"
   }
 }
