@@ -51,31 +51,31 @@
       9,
       10
     ],
-    "racha": 2,
-    "misses": 9,
-    "is_active": true,
+    "racha": 3,
+    "misses": 10,
+    "is_active": false,
     "candidatos": [
       {
-        "numero": "56",
-        "animal": "TIBURÓN"
+        "numero": "30",
+        "animal": "CAIMÁN"
       },
       {
-        "numero": "26",
-        "animal": "VACA"
+        "numero": "13",
+        "animal": "MONO"
       },
       {
-        "numero": "54",
-        "animal": "GRILLO"
+        "numero": "38",
+        "animal": "BÚFALO"
       },
       {
-        "numero": "6",
-        "animal": "RANA"
+        "numero": "31",
+        "animal": "LAPA"
       },
       {
-        "numero": "24",
-        "animal": "IGUANA"
+        "numero": "27",
+        "animal": "PERRO"
       }
     ],
-    "ultimo_str": "#19 Chivo (10:40 AM)"
+    "ultimo_str": "#3 Cienpies (11:40 AM)"
   }
 }
