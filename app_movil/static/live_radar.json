@@ -1,33 +1,4 @@
 {
-  "Lotto Gato": {
-    "title": "Lotto Gato",
-    "emoji": "🐱",
-    "payout": 30.0,
-    "target_streaks": [
-      1,
-      2,
-      5,
-      6
-    ],
-    "racha": 20,
-    "misses": 12,
-    "is_active": false,
-    "candidatos": [
-      {
-        "numero": "29",
-        "animal": "ELEFANTE"
-      },
-      {
-        "numero": "21",
-        "animal": "GALLO"
-      },
-      {
-        "numero": "32",
-        "animal": "ARDILLA"
-      }
-    ],
-    "ultimo_str": "#5 Leon (10:10 AM)"
-  },
   "Loto Chaima": {
     "title": "Loto Chaima",
     "emoji": "🏹",
@@ -41,73 +12,32 @@
       5,
       6
     ],
-    "racha": 10,
+    "racha": 11,
     "misses": 14,
     "is_active": false,
     "candidatos": [
-      {
-        "numero": "22",
-        "animal": "CAMELLO"
-      },
       {
         "numero": "52",
         "animal": "PULPO"
       },
       {
-        "numero": "13",
-        "animal": "MONO"
+        "numero": "34",
+        "animal": "VENADO"
       },
       {
-        "numero": "20",
-        "animal": "COCHINO"
-      },
-      {
-        "numero": "47",
-        "animal": "PAVO REAL"
-      }
-    ],
-    "ultimo_str": "#5 León (10:00 AM)"
-  },
-  "Guacharo Activo": {
-    "title": "Guacharo",
-    "emoji": "🦇",
-    "payout": 60.0,
-    "target_streaks": [
-      1,
-      2,
-      3,
-      4,
-      6,
-      7,
-      8,
-      9
-    ],
-    "racha": 1,
-    "misses": 0,
-    "is_active": true,
-    "candidatos": [
-      {
-        "numero": "57",
-        "animal": "PATO"
-      },
-      {
-        "numero": "55",
-        "animal": "OSO HORMIGUERO"
-      },
-      {
-        "numero": "45",
-        "animal": "GARZA"
-      },
-      {
-        "numero": "10",
-        "animal": "TIGRE"
+        "numero": "43",
+        "animal": "MARIPOSA"
       },
       {
         "numero": "37",
         "animal": "TORTUGA"
+      },
+      {
+        "numero": "45",
+        "animal": "GARZA"
       }
     ],
-    "ultimo_str": "#23 Cebra (10:00 AM)"
+    "ultimo_str": "#24 Iguana (11:00 AM)"
   },
   "Gatazo": {
     "title": "Gatazo",
@@ -147,71 +77,5 @@
       }
     ],
     "ultimo_str": "#19 Chivo (10:40 AM)"
-  },
-  "Monje Millonario": {
-    "title": "Monje Millonario",
-    "emoji": "🧘‍♂️",
-    "payout": 60.0,
-    "target_streaks": [
-      0,
-      1,
-      2,
-      3,
-      4,
-      6,
-      7,
-      10
-    ],
-    "racha": 59,
-    "misses": 31,
-    "is_active": false,
-    "candidatos": [
-      {
-        "numero": "23",
-        "animal": "CEBRA"
-      },
-      {
-        "numero": "68",
-        "animal": "JAGUAR"
-      },
-      {
-        "numero": "62",
-        "animal": "CACHICAMO"
-      },
-      {
-        "numero": "48",
-        "animal": "PUERCOESPÍN"
-      }
-    ],
-    "ultimo_str": "#34 Venado (10:05 AM)"
-  },
-  "Granja Millonaria - Granjazo": {
-    "title": "Granjazo",
-    "emoji": "🚜",
-    "payout": 60.0,
-    "target_streaks": [
-      0,
-      1,
-      2,
-      3
-    ],
-    "racha": 8,
-    "misses": 28,
-    "is_active": false,
-    "candidatos": [
-      {
-        "numero": "36",
-        "animal": "CULEBRA"
-      },
-      {
-        "numero": "49",
-        "animal": "PEREZA"
-      },
-      {
-        "numero": "17",
-        "animal": "PAVO"
-      }
-    ],
-    "ultimo_str": "#60 Tiburón (10:30 AM)"
   }
 }

@@ -57,25 +57,6 @@ DEFAULT_BANKROLL = 200.0
 QUARANTINE_MISSES = 0
 
 RULETAS = {
-    "Lotto Gato": {
-        "file": os.path.join(ROOT_DIR, "lotto_gato.csv"),
-        "title": "Lotto Gato",
-        "lags": [18, 38, 14],
-        "target_streaks": [1, 2, 5, 6],
-        "wr_optimos": [1, 2, 5, 6],
-        "rec_w": 4,
-        "excl_today": True,
-        "excl_24h": False,
-        "dpd": 10,
-        "close_hora": "7:10 PM",
-        "k_cap": 3,
-        "anti_clustering": False,
-        "blacklist": [],
-        "markov_snipers": {"14": "0", "27": "15", "3": "7"},
-        "mirror_pairs": {},
-        "payout": 30.0,
-        "emoji": "🐱"
-    },
     "Loto Chaima": {
         "file": os.path.join(ROOT_DIR, "loto_chaima.csv"),
         "title": "Loto Chaima",
@@ -98,28 +79,6 @@ RULETAS = {
         "payout": 60.0,
         "emoji": "🏹"
     },
-    "Guacharo Activo": {
-        "file": os.path.join(ROOT_DIR, "data_vz", "guacharo_activo_2anios.csv"),
-        "title": "Guacharo",
-        "lags": [25, 15, 63, 41, 21, 27, 14, 58],
-        "wf_window": 1000,
-        "wf_pool": 150,
-        "wf_k_sel": 8,
-        "target_streaks": [1, 2, 3, 4, 6, 7, 8, 9],
-        "wr_optimos": [1, 2, 3, 4, 6, 7, 8, 9],
-        "rec_w": 4,
-        "excl_today": True,
-        "excl_24h": True,
-        "dpd": 12,
-        "close_hora": "7:00 PM",
-        "k_cap": 5,
-        "anti_clustering": False,
-        "blacklist": ["75"],
-        "markov_snipers": {"8": "67", "48": "33", "29": "2", "16": "39", "11": "63", "37": "15"},
-        "mirror_pairs": {},
-        "payout": 60.0,
-        "emoji": "🦇"
-    },
     "Gatazo": {
         "file": os.path.join(ROOT_DIR, "gatazo.csv"),
         "title": "Gatazo",
@@ -138,44 +97,6 @@ RULETAS = {
         "mirror_pairs": {},
         "payout": 60.0,
         "emoji": "🐯"
-    },
-    "Monje Millonario": {
-        "file": os.path.join(ROOT_DIR, "monje_millonario.csv"),
-        "title": "Monje Millonario",
-        "lags": [24, 42, 48, 31, 36, 41, 46, 51],
-        "target_streaks": [0, 1, 2, 3, 4, 6, 7, 10],
-        "wr_optimos": [0, 1, 2, 3, 4, 6, 7, 10],
-        "rec_w": 4,
-        "excl_today": True,
-        "excl_24h": True,
-        "dpd": 12,
-        "close_hora": "7:05 PM",
-        "k_cap": 5,
-        "anti_clustering": False,
-        "blacklist": ["75"],
-        "markov_snipers": {},
-        "mirror_pairs": {},
-        "payout": 60.0,
-        "emoji": "🧘‍♂️"
-    },
-    "Granja Millonaria - Granjazo": {
-        "file": os.path.join(ROOT_DIR, "granja_millonaria_granjazo.csv"),
-        "title": "Granjazo",
-        "lags": [45, 26, 15],
-        "target_streaks": [0, 1, 2, 3],
-        "wr_optimos": [0, 1, 2, 3],
-        "rec_w": 4,
-        "excl_today": True,
-        "excl_24h": False,
-        "dpd": 10,
-        "close_hora": "8:30 PM",
-        "k_cap": 5,
-        "anti_clustering": False,
-        "blacklist": [],
-        "markov_snipers": {},
-        "mirror_pairs": {},
-        "payout": 60.0,
-        "emoji": "🚜"
     }
 }
 
@@ -587,12 +508,13 @@ def parse_tuazar_results_pure():
     yest_iso = (datetime.date.today() - datetime.timedelta(days=1)).strftime("%Y-%m-%d")
     dates = [yest_iso, today_iso]
 
-    # 1. TripleGato API (Lotto Gato y Gatazo)
+    # 1. TripleGato API (Gatazo)
     tg_map = [
-        ("res-gato", "Lotto Gato"),
         ("res-gatazo", "Gatazo")
     ]
     for endpoint, ruleta_name in tg_map:
+        if ruleta_name not in extracted:
+            continue
         for d_str in dates:
             url = f"https://triplegato.com/api/{endpoint}?fecha={d_str}"
             body = fetch_scraper_url(url, timeout=8)
@@ -624,12 +546,9 @@ def parse_tuazar_results_pure():
             except Exception:
                 pass
 
-    # 2. ResultadosVenezuela (Loto Chaima, Monje Millonario, Guacharo Activo, Granjazo)
+    # 2. ResultadosVenezuela (Loto Chaima)
     rv_map = [
-        ("loto-chaima", "Loto Chaima"),
-        ("monje-millonario", "Monje Millonario"),
-        ("guacharo-activo", "Guacharo Activo"),
-        ("granjazo", "Granja Millonaria - Granjazo")
+        ("loto-chaima", "Loto Chaima")
     ]
     meses_es = {
         'enero': 1, 'febrero': 2, 'marzo': 3, 'abril': 4, 'mayo': 5, 'junio': 6,
@@ -641,6 +560,8 @@ def parse_tuazar_results_pure():
     )
 
     for slug, ruleta_name in rv_map:
+        if ruleta_name not in extracted:
+            continue
         url = f"https://resultadosvenezuela.com/lottery/{slug}"
         html = fetch_scraper_url(url, timeout=10)
         if not html:
@@ -670,8 +591,8 @@ def parse_tuazar_results_pure():
                 "loteria": ruleta_name
             })
 
-    # 3. Fallback a lottoresultados si Guacharo o Granjazo vienen vacíos
-    if not extracted["Guacharo Activo"] or not extracted["Granja Millonaria - Granjazo"]:
+    # 3. Fallback a lottoresultados solo para ruletas activas que requieran respaldo
+    if any(r in extracted and not extracted[r] for r in ("Guacharo Activo", "Granja Millonaria - Granjazo")):
         lr_map = [
             ("guacharo-activo", "Guacharo Activo"),
             ("el-granjazo-granja-millonaria", "Granja Millonaria - Granjazo")
@@ -681,7 +602,7 @@ def parse_tuazar_results_pure():
             re.DOTALL | re.IGNORECASE
         )
         for slug, ruleta_name in lr_map:
-            if extracted[ruleta_name]:
+            if ruleta_name not in extracted or extracted[ruleta_name]:
                 continue
             url = f"https://www.lottoresultados.com/resultados/animalitos/{slug}"
             html = fetch_scraper_url(url, timeout=10)
@@ -980,6 +901,11 @@ def evaluate_and_update_all_pure(live_data):
             else:
                 if r_name in state["pending_bets"]:
                     del state["pending_bets"][r_name]
+
+    # Purgar apuestas pendientes de ruletas desactivadas
+    for k_pb in list(state["pending_bets"].keys()):
+        if k_pb not in RULETAS:
+            del state["pending_bets"][k_pb]
 
     state["bankroll"] = bankroll
     state["peak_bankroll"] = peak

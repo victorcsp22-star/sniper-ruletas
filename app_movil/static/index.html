@@ -198,11 +198,11 @@ if ('serviceWorker' in navigator) {
       </div>
     </section>
 
-    <!-- Radar Táctico de las 7 Ruletas -->
+    <!-- Radar Táctico de las 2 Ruletas -->
     <section class="space-y-2.5">
       <div class="flex items-center justify-between px-1">
         <h2 class="text-xs font-bold uppercase tracking-wider text-slate-400 flex items-center gap-1.5">
-          <i data-lucide="radar" class="w-3.5 h-3.5 text-cyan-400"></i> Radar de las 7 Ruletas
+          <i data-lucide="radar" class="w-3.5 h-3.5 text-cyan-400"></i> Radar de las 2 Ruletas (Élite)
         </h2>
         <span class="text-[10px] text-emerald-400 font-mono font-bold">Burbujas: 🟢 $1.50 | 🟡 $1.00 | 🔴 $0.50</span>
       </div>
@@ -459,12 +459,12 @@ if ('serviceWorker' in navigator) {
                 <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
               </div>
               <h3 class="text-xs font-bold text-slate-300 uppercase">Sin Compras para Esta Ronda</h3>
-              <p class="text-[11px] text-slate-400 mt-1">Las 7 ruletas están en estado de espera disciplinada sin arriesgar capital.</p>
+              <p class="text-[11px] text-slate-400 mt-1">Las 2 ruletas activas (Gatazo y Loto Chaima) están en estado de espera disciplinada sin arriesgar capital.</p>
             </div>
           `;
         }
 
-        // 3. Radar de las 7 Ruletas
+        // 3. Radar de las 2 Ruletas (Élite)
         const radarContainer = document.getElementById('radar-list');
         radarContainer.innerHTML = '';
 
@@ -660,13 +660,8 @@ if ('serviceWorker' in navigator) {
         <div>
           <label class="text-[11px] text-slate-400 block mb-1 font-semibold uppercase">1. Selecciona la Ruleta:</label>
           <select id="manual-ruleta" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-xs text-white focus:outline-none focus:border-amber-400">
-            <option value="Lotto Gato">🐱 Lotto Gato</option>
-            <option value="Loto Chaima">🏹 Loto Chaima</option>
-            <option value="Guacharo Activo">🦇 Guacharo Activo</option>
-            <option value="Lotto Activo">🦁 Lotto Activo</option>
-            <option value="Ruleta Royal">👑 Ruleta Royal</option>
             <option value="Gatazo">🐯 Gatazo</option>
-            <option value="Monje Millonario">🧘‍♂️ Monje Millonario</option>
+            <option value="Loto Chaima">🏹 Loto Chaima</option>
           </select>
         </div>
 

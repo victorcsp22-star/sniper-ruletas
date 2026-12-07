@@ -60,27 +60,6 @@
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
   "pending_bets": {
-    "Guacharo Activo": {
-      "ruleta": "Guacharo Activo",
-      "candidatos": [
-        "57",
-        "55",
-        "45",
-        "10",
-        "37"
-      ],
-      "candidatos_str": "#57 PATO [P:10/10], #55 OSO HORMIGUERO [P:10/10], #45 GARZA [P:10/10], #10 TIGRE [P:10/10], #37 TORTUGA [P:10/10]",
-      "total_cands": 5,
-      "stake_unit": 1.0,
-      "total_stake": 5.0,
-      "posible_premio": 60.0,
-      "payout": 60.0,
-      "peso_agente": 10,
-      "peso_label": "P:10/10",
-      "smart_label": "🎯 Canasta Rezagados [P:10/10]",
-      "last_salido_str": "#23 Cebra (10:00 AM)",
-      "created_at": "2026-12-07 11:05:34 AM"
-    },
     "Gatazo": {
       "ruleta": "Gatazo",
       "candidatos": [
