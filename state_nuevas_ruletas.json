@@ -1,5 +1,5 @@
 {
-  "bankroll": -1144.0,
+  "bankroll": -1149.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -63,13 +63,34 @@
     "Guacharo Activo": {
       "ruleta": "Guacharo Activo",
       "candidatos": [
-        "50",
-        "23",
-        "16",
-        "44",
-        "52"
+        "57",
+        "55",
+        "45",
+        "10",
+        "37"
       ],
-      "candidatos_str": "#50 CANARIO [P:7/10], #23 CEBRA [P:7/10], #16 OSO [P:7/10], #44 CHIGÜIRE [P:7/10], #52 PULPO [P:7/10]",
+      "candidatos_str": "#57 PATO [P:10/10], #55 OSO HORMIGUERO [P:10/10], #45 GARZA [P:10/10], #10 TIGRE [P:10/10], #37 TORTUGA [P:10/10]",
+      "total_cands": 5,
+      "stake_unit": 1.0,
+      "total_stake": 5.0,
+      "posible_premio": 60.0,
+      "payout": 60.0,
+      "peso_agente": 10,
+      "peso_label": "P:10/10",
+      "smart_label": "🎯 Canasta Rezagados [P:10/10]",
+      "last_salido_str": "#23 Cebra (10:00 AM)",
+      "created_at": "2026-12-07 11:05:34 AM"
+    },
+    "Gatazo": {
+      "ruleta": "Gatazo",
+      "candidatos": [
+        "56",
+        "26",
+        "54",
+        "6",
+        "24"
+      ],
+      "candidatos_str": "#56 TIBURÓN [P:7/10], #26 VACA [P:7/10], #54 GRILLO [P:7/10], #6 RANA [P:7/10], #24 IGUANA [P:7/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
@@ -78,8 +99,8 @@
       "peso_agente": 7,
       "peso_label": "P:7/10",
       "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#56 Tiburón (7:00 PM)",
-      "created_at": "2026-12-06 11:14:56 PM"
+      "last_salido_str": "#19 Chivo (10:40 AM)",
+      "created_at": "2026-12-07 11:05:34 AM"
     }
   },
   "effective_kelly": 0.1125,
