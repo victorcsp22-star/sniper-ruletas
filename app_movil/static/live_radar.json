@@ -126,23 +126,27 @@
     "is_active": false,
     "candidatos": [
       {
-        "numero": "50",
-        "animal": "CANARIO"
+        "numero": "65",
+        "animal": "ARAÑA"
       },
       {
-        "numero": "15",
-        "animal": "ZORRO"
+        "numero": "71",
+        "animal": "GUACAMAYA"
       },
       {
-        "numero": "21",
-        "animal": "GALLO"
+        "numero": "23",
+        "animal": "CEBRA"
       },
       {
-        "numero": "46",
-        "animal": "PUMA"
+        "numero": "10",
+        "animal": "TIGRE"
+      },
+      {
+        "numero": "1",
+        "animal": "CARNERO"
       }
     ],
-    "ultimo_str": "#00 Ballena (6:40 PM)"
+    "ultimo_str": "#21 Gallo (7:40 PM)"
   },
   "Monje Millonario": {
     "title": "Monje Millonario",
@@ -195,19 +199,23 @@
       2,
       3
     ],
-    "racha": 4,
+    "racha": 6,
     "misses": 28,
     "is_active": false,
     "candidatos": [
+      {
+        "numero": "71",
+        "animal": "GUACAMAYA"
+      },
       {
         "numero": "19",
         "animal": "CHIVO"
       },
       {
-        "numero": "52",
-        "animal": "PULPO"
+        "numero": "59",
+        "animal": "PANTERA"
       }
     ],
-    "ultimo_str": "#27 Perro (6:30 PM)"
+    "ultimo_str": "#5 León (8:30 PM)"
   }
 }
