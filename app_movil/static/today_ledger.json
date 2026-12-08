@@ -1,38 +1,11 @@
 {
-  "items": [
-    {
-      "fecha": "2026-12-07",
-      "hora": "10:40 AM",
-      "ruleta": "Gatazo",
-      "candidatos": "#5 LEÓN [P:7/10], #72 GORILA [P:7/10], #14 PALOMA [P:7/10], #34 VENADO [P:7/10], #3 CIEMPIÉS [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[19] Chivo",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1149.0,
-      "emoji": "🐯"
-    },
-    {
-      "fecha": "2026-12-07",
-      "hora": "11:40 AM",
-      "ruleta": "Gatazo",
-      "candidatos": "#56 TIBURÓN [P:7/10], #26 VACA [P:7/10], #54 GRILLO [P:7/10], #6 RANA [P:7/10], #24 IGUANA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[3] Cienpies",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1154.0,
-      "emoji": "🐯"
-    }
-  ],
+  "items": [],
   "summary": {
-    "ops_today": 2,
+    "ops_today": 0,
     "wins_today": 0,
-    "inv_today": 10.0,
+    "inv_today": 0.0,
     "cob_today": 0.0,
-    "pnl_today": -10.0,
+    "pnl_today": 0.0,
     "win_rate_today": 0.0
   }
 }
