@@ -1,77 +1,11 @@
 {
-  "items": [
-    {
-      "fecha": "2026-12-08",
-      "hora": "8:00 AM",
-      "ruleta": "Loto Chaima",
-      "candidatos": "#44 CHIGÜIRE [P:7/10], #1 CARNERO [P:7/10], #34 VENADO [P:7/10], #47 PAVO REAL [P:7/10], #49 PEREZA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[33] Pescado",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1175.0,
-      "emoji": "🏹"
-    },
-    {
-      "fecha": "2026-12-08",
-      "hora": "9:00 AM",
-      "ruleta": "Loto Chaima",
-      "candidatos": "#42 TUCÁN [P:7/10], #23 CEBRA [P:7/10], #2 TORO [P:7/10], #26 VACA [P:7/10], #36 CULEBRA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[45] Garza",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1180.0,
-      "emoji": "🏹"
-    },
-    {
-      "fecha": "2026-12-08",
-      "hora": "10:00 AM",
-      "ruleta": "Loto Chaima",
-      "candidatos": "#0 DELFÍN [P:7/10], #43 MARIPOSA [P:7/10], #47 PAVO REAL [P:7/10], #4 ALACRÁN [P:7/10], #55 OSO HORMIGUERO [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[50] Canario",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1185.0,
-      "emoji": "🏹"
-    },
-    {
-      "fecha": "2026-12-08",
-      "hora": "11:00 AM",
-      "ruleta": "Loto Chaima",
-      "candidatos": "#11 GATO [P:7/10], #8 RATÓN [P:7/10], #44 CHIGÜIRE [P:7/10], #19 CHIVO [P:7/10], #21 GALLO [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[18] Burro",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1190.0,
-      "emoji": "🏹"
-    },
-    {
-      "fecha": "2026-12-08",
-      "hora": "9:40 AM",
-      "ruleta": "Gatazo",
-      "candidatos": "#54 GRILLO [P:7/10], #19 CHIVO [P:7/10], #45 GARZA [P:7/10], #30 CAIMÁN [P:7/10], #00 BALLENA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[38] Bufalo",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1195.0,
-      "emoji": "🐯"
-    }
-  ],
+  "items": [],
   "summary": {
-    "ops_today": 5,
+    "ops_today": 0,
     "wins_today": 0,
-    "inv_today": 25.0,
+    "inv_today": 0.0,
     "cob_today": 0.0,
-    "pnl_today": -25.0,
+    "pnl_today": 0.0,
     "win_rate_today": 0.0
   }
 }
