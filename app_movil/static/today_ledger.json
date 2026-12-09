@@ -1,11 +1,38 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-12-09",
+      "hora": "8:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#22 CAMELLO [P:7/10], #12 CABALLO [P:7/10], #24 IGUANA [P:7/10], #29 ELEFANTE [P:7/10], #44 CHIGÜIRE [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[8] Ratón",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -1192.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-09",
+      "hora": "9:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#1 CARNERO [P:7/10], #28 ZAMURO [P:7/10], #38 BÚFALO [P:7/10], #30 CAIMÁN [P:7/10], #54 GRILLO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[38] Búfalo",
+      "cobrado": 60.0,
+      "pnl": 55.0,
+      "saldo": -1137.0,
+      "emoji": "🏹"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
-    "wins_today": 0,
-    "inv_today": 0.0,
-    "cob_today": 0.0,
-    "pnl_today": 0.0,
-    "win_rate_today": 0.0
+    "ops_today": 2,
+    "wins_today": 1,
+    "inv_today": 10.0,
+    "cob_today": 60.0,
+    "pnl_today": 50.0,
+    "win_rate_today": 50.0
   }
 }
