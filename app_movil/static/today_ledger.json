@@ -1,38 +1,11 @@
 {
-  "items": [
-    {
-      "fecha": "2026-12-10",
-      "hora": "2:00 PM",
-      "ruleta": "Loto Chaima",
-      "candidatos": "#6 RANA [P:4/10]",
-      "cands_count": 1,
-      "total_bet": 1.0,
-      "resultado": "[39] Lechuza",
-      "cobrado": 0.0,
-      "pnl": -1.0,
-      "saldo": -1129.0,
-      "emoji": "🏹"
-    },
-    {
-      "fecha": "2026-12-10",
-      "hora": "3:40 PM",
-      "ruleta": "Gatazo",
-      "candidatos": "#20 COCHINO [P:7/10], #58 HORMIGA [P:7/10], #39 LECHUZA [P:7/10], #26 VACA [P:7/10], #40 AVISPA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[6] Rana",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -1134.0,
-      "emoji": "🐯"
-    }
-  ],
+  "items": [],
   "summary": {
-    "ops_today": 2,
+    "ops_today": 0,
     "wins_today": 0,
-    "inv_today": 6.0,
+    "inv_today": 0.0,
     "cob_today": 0.0,
-    "pnl_today": -6.0,
+    "pnl_today": 0.0,
     "win_rate_today": 0.0
   }
 }
