@@ -1,5 +1,5 @@
 {
-  "bankroll": -1159.0,
+  "bankroll": -1114.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -63,13 +63,13 @@
     "Loto Chaima": {
       "ruleta": "Loto Chaima",
       "candidatos": [
-        "44",
-        "1",
-        "27",
-        "23",
-        "45"
+        "33",
+        "55",
+        "12",
+        "36",
+        "13"
       ],
-      "candidatos_str": "#44 CHIGÜIRE [P:7/10], #1 CARNERO [P:7/10], #27 PERRO [P:7/10], #23 CEBRA [P:7/10], #45 GARZA [P:7/10]",
+      "candidatos_str": "#33 PESCADO [P:7/10], #55 OSO HORMIGUERO [P:7/10], #12 CABALLO [P:7/10], #36 CULEBRA [P:7/10], #13 MONO [P:7/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
@@ -78,8 +78,8 @@
       "peso_agente": 7,
       "peso_label": "P:7/10",
       "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#51 Pelícano (7:00 PM)",
-      "created_at": "2026-12-11 10:24:32 AM"
+      "last_salido_str": "#41 Canguro (7:00 PM)",
+      "created_at": "2026-12-12 03:36:29 AM"
     }
   },
   "effective_kelly": 0.1125,
