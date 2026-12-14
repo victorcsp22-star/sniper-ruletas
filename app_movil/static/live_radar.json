@@ -51,31 +51,31 @@
       9,
       10
     ],
-    "racha": 4,
-    "misses": 2,
-    "is_active": true,
+    "racha": 5,
+    "misses": 3,
+    "is_active": false,
     "candidatos": [
       {
-        "numero": "3",
-        "animal": "CIEMPIÉS"
+        "numero": "6",
+        "animal": "RANA"
       },
       {
-        "numero": "67",
-        "animal": "AVESTRUZ"
+        "numero": "00",
+        "animal": "BALLENA"
       },
       {
-        "numero": "21",
-        "animal": "GALLO"
+        "numero": "51",
+        "animal": "PELICANO"
       },
       {
-        "numero": "33",
-        "animal": "PESCADO"
+        "numero": "18",
+        "animal": "BURRO"
       },
       {
-        "numero": "48",
-        "animal": "PUERCOESPÍN"
+        "numero": "20",
+        "animal": "COCHINO"
       }
     ],
-    "ultimo_str": "#10 Tigre (6:40 PM)"
+    "ultimo_str": "#57 Pato (7:40 PM)"
   }
 }
