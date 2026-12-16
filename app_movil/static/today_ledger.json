@@ -12,14 +12,27 @@
       "pnl": -5.0,
       "saldo": -962.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-16",
+      "hora": "11:40 AM",
+      "ruleta": "Gatazo",
+      "candidatos": "#58 HORMIGA [P:8/10], #32 ARDILLA [P:8/10], #38 BÚFALO [P:8/10], #51 PELICANO [P:8/10], #14 PALOMA [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[21] Gallo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -967.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 1,
+    "ops_today": 2,
     "wins_today": 0,
-    "inv_today": 5.0,
+    "inv_today": 10.0,
     "cob_today": 0.0,
-    "pnl_today": -5.0,
+    "pnl_today": -10.0,
     "win_rate_today": 0.0
   }
 }
