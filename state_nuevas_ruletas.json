@@ -1,5 +1,5 @@
 {
-  "bankroll": -957.0,
+  "bankroll": -962.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -59,7 +59,29 @@
     "Loto Chaima": "2026-11-10 6:00 PM",
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
-  "pending_bets": {},
+  "pending_bets": {
+    "Gatazo": {
+      "ruleta": "Gatazo",
+      "candidatos": [
+        "58",
+        "32",
+        "38",
+        "51",
+        "14"
+      ],
+      "candidatos_str": "#58 HORMIGA [P:8/10], #32 ARDILLA [P:8/10], #38 BÚFALO [P:8/10], #51 PELICANO [P:8/10], #14 PALOMA [P:8/10]",
+      "total_cands": 5,
+      "stake_unit": 1.0,
+      "total_stake": 5.0,
+      "posible_premio": 60.0,
+      "payout": 60.0,
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#57 Pato (10:40 AM)",
+      "created_at": "2026-12-16 02:56:43 PM"
+    }
+  },
   "effective_kelly": 0.1125,
   "damping": 0.15,
   "cycle_elapsed_days": 1.4634480404513888,
