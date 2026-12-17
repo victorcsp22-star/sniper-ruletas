@@ -51,31 +51,31 @@
       9,
       10
     ],
-    "racha": 20,
+    "racha": 0,
     "misses": 6,
     "is_active": false,
     "candidatos": [
       {
-        "numero": "6",
-        "animal": "RANA"
+        "numero": "71",
+        "animal": "GUACAMAYA"
       },
       {
-        "numero": "61",
-        "animal": "COLIBRÍ"
+        "numero": "24",
+        "animal": "IGUANA"
       },
       {
-        "numero": "57",
-        "animal": "PATO"
+        "numero": "2",
+        "animal": "TORO"
       },
       {
-        "numero": "64",
-        "animal": "GAVILÁN"
+        "numero": "26",
+        "animal": "VACA"
       },
       {
-        "numero": "14",
-        "animal": "PALOMA"
+        "numero": "31",
+        "animal": "LAPA"
       }
     ],
-    "ultimo_str": "#51 Pelicano (10:40 AM)"
+    "ultimo_str": "#52 Pulpo (3:40 PM)"
   }
 }
