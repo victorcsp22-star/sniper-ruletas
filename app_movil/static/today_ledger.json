@@ -1,38 +1,11 @@
 {
-  "items": [
-    {
-      "fecha": "2026-12-16",
-      "hora": "10:40 AM",
-      "ruleta": "Gatazo",
-      "candidatos": "#1 CARNERO [P:8/10], #61 COLIBRÍ [P:8/10], #71 GUACAMAYA [P:8/10], #3 CIEMPIÉS [P:8/10], #45 GARZA [P:8/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[57] Pato",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -962.0,
-      "emoji": "🐯"
-    },
-    {
-      "fecha": "2026-12-16",
-      "hora": "11:40 AM",
-      "ruleta": "Gatazo",
-      "candidatos": "#58 HORMIGA [P:8/10], #32 ARDILLA [P:8/10], #38 BÚFALO [P:8/10], #51 PELICANO [P:8/10], #14 PALOMA [P:8/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[21] Gallo",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -967.0,
-      "emoji": "🐯"
-    }
-  ],
+  "items": [],
   "summary": {
-    "ops_today": 2,
+    "ops_today": 0,
     "wins_today": 0,
-    "inv_today": 10.0,
+    "inv_today": 0.0,
     "cob_today": 0.0,
-    "pnl_today": -10.0,
+    "pnl_today": 0.0,
     "win_rate_today": 0.0
   }
 }
