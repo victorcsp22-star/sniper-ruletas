@@ -1,11 +1,25 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-12-18",
+      "hora": "9:40 AM",
+      "ruleta": "Gatazo",
+      "candidatos": "#2 TORO [P:7/10], #51 PELICANO [P:7/10], #9 ÁGUILA [P:7/10], #10 TIGRE [P:7/10], #60 CAMALEÓN [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[24] Iguana",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -978.0,
+      "emoji": "🐯"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
+    "ops_today": 1,
     "wins_today": 0,
-    "inv_today": 0.0,
+    "inv_today": 5.0,
     "cob_today": 0.0,
-    "pnl_today": 0.0,
+    "pnl_today": -5.0,
     "win_rate_today": 0.0
   }
 }
