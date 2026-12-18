@@ -64,14 +64,92 @@
       "pnl": -5.0,
       "saldo": -938.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "4:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#50 CANARIO [P:7/10], #8 RATÓN [P:7/10], #18 BURRO [P:7/10], #53 CARACOL [P:7/10], #11 GATO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[38] Búfalo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -943.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "5:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#7 PERICO [P:7/10], #11 GATO [P:7/10], #14 PALOMA [P:7/10], #29 ELEFANTE [P:7/10], #52 PULPO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[47] Pavo Real",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -948.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "6:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#53 CARACOL [P:7/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[45] Garza",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -949.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "7:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#14 PALOMA [P:7/10], #50 CANARIO [P:7/10], #39 LECHUZA [P:7/10], #41 CANGURO [P:7/10], #34 VENADO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[3] Ciempiés",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -954.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "4:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#26 VACA [P:9/10], #72 GORILA [P:9/10], #10 TIGRE [P:9/10], #57 PATO [P:9/10], #51 PELICANO [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[17] Pavo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -959.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-18",
+      "hora": "6:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#32 ARDILLA [P:9/10], #19 CHIVO [P:9/10], #73 HIPOPÓTAMO [P:9/10], #71 GUACAMAYA [P:9/10], #1 CARNERO [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[12] Caballo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -964.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 5,
+    "ops_today": 11,
     "wins_today": 1,
-    "inv_today": 25.0,
+    "inv_today": 51.0,
     "cob_today": 60.0,
-    "pnl_today": 35.0,
-    "win_rate_today": 20.0
+    "pnl_today": 9.0,
+    "win_rate_today": 9.1
   }
 }

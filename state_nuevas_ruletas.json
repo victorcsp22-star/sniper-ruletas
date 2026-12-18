@@ -1,5 +1,5 @@
 {
-  "bankroll": -938.0,
+  "bankroll": -964.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -63,13 +63,13 @@
     "Loto Chaima": {
       "ruleta": "Loto Chaima",
       "candidatos": [
-        "50",
-        "8",
-        "18",
-        "53",
-        "11"
+        "26",
+        "37",
+        "17",
+        "7",
+        "40"
       ],
-      "candidatos_str": "#50 CANARIO [P:7/10], #8 RATÓN [P:7/10], #18 BURRO [P:7/10], #53 CARACOL [P:7/10], #11 GATO [P:7/10]",
+      "candidatos_str": "#26 VACA [P:7/10], #37 TORTUGA [P:7/10], #17 PAVO [P:7/10], #7 PERICO [P:7/10], #40 AVISPA [P:7/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
@@ -78,29 +78,8 @@
       "peso_agente": 7,
       "peso_label": "P:7/10",
       "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#1 Carnero (3:00 PM)",
-      "created_at": "2026-12-18 07:58:18 PM"
-    },
-    "Gatazo": {
-      "ruleta": "Gatazo",
-      "candidatos": [
-        "26",
-        "72",
-        "10",
-        "57",
-        "51"
-      ],
-      "candidatos_str": "#26 VACA [P:9/10], #72 GORILA [P:9/10], #10 TIGRE [P:9/10], #57 PATO [P:9/10], #51 PELICANO [P:9/10]",
-      "total_cands": 5,
-      "stake_unit": 1.0,
-      "total_stake": 5.0,
-      "posible_premio": 60.0,
-      "payout": 60.0,
-      "peso_agente": 9,
-      "peso_label": "P:9/10",
-      "smart_label": "🎯 Canasta Rezagados [P:9/10]",
-      "last_salido_str": "#42 Tucan (3:40 PM)",
-      "created_at": "2026-12-18 07:58:18 PM"
+      "last_salido_str": "#3 Ciempiés (7:00 PM)",
+      "created_at": "2026-12-18 11:30:18 PM"
     }
   },
   "effective_kelly": 0.1125,
