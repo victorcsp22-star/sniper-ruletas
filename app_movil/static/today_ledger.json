@@ -64,14 +64,79 @@
       "pnl": 55.0,
       "saldo": -869.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "3:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#42 TUCÁN [P:9/10], #13 MONO [P:9/10], #39 LECHUZA [P:9/10], #14 PALOMA [P:9/10], #40 AVISPA [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[33] Pescado",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -874.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "4:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#5 LEÓN [P:9/10], #15 ZORRO [P:9/10], #41 CANGURO [P:9/10], #9 ÁGUILA [P:9/10], #26 VACA [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[10] Tigre",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -879.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "5:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#42 TUCÁN [P:8/10], #39 LECHUZA [P:8/10], #50 CANARIO [P:8/10], #21 GALLO [P:8/10], #41 CANGURO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[35] Jirafa",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -884.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "4:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#57 PATO [P:10/10], #15 ZORRO [P:10/10], #23 CEBRA [P:10/10], #19 CHIVO [P:10/10], #6 RANA [P:10/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[42] Tucan",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -889.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-19",
+      "hora": "5:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#21 GALLO [P:9/10], #12 CABALLO [P:9/10], #26 VACA [P:9/10], #52 PULPO [P:9/10], #70 BISONTE [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[38] Bufalo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -894.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 5,
+    "ops_today": 10,
     "wins_today": 2,
-    "inv_today": 25.0,
+    "inv_today": 50.0,
     "cob_today": 120.0,
-    "pnl_today": 95.0,
-    "win_rate_today": 40.0
+    "pnl_today": 70.0,
+    "win_rate_today": 20.0
   }
 }
