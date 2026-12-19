@@ -60,26 +60,26 @@
     "Granja Millonaria - Granjazo": "2026-11-10 6:30 PM"
   },
   "pending_bets": {
-    "Loto Chaima": {
-      "ruleta": "Loto Chaima",
+    "Gatazo": {
+      "ruleta": "Gatazo",
       "candidatos": [
-        "26",
-        "37",
-        "17",
-        "7",
-        "40"
+        "2",
+        "54",
+        "51",
+        "6",
+        "10"
       ],
-      "candidatos_str": "#26 VACA [P:7/10], #37 TORTUGA [P:7/10], #17 PAVO [P:7/10], #7 PERICO [P:7/10], #40 AVISPA [P:7/10]",
+      "candidatos_str": "#2 TORO [P:8/10], #54 GRILLO [P:8/10], #51 PELICANO [P:8/10], #6 RANA [P:8/10], #10 TIGRE [P:8/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
       "posible_premio": 60.0,
       "payout": 60.0,
-      "peso_agente": 7,
-      "peso_label": "P:7/10",
-      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#3 Ciempiés (7:00 PM)",
-      "created_at": "2026-12-18 11:30:18 PM"
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#3 Cienpies (9:40 AM)",
+      "created_at": "2026-12-19 02:34:20 PM"
     }
   },
   "effective_kelly": 0.1125,
