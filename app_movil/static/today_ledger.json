@@ -129,14 +129,40 @@
       "pnl": -5.0,
       "saldo": -897.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "4:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#51 PELICANO [P:8/10], #38 BÚFALO [P:8/10], #17 PAVO [P:8/10], #48 PUERCOESPÍN [P:8/10], #8 RATÓN [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[23] Cebra",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -902.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "5:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#42 TUCÁN [P:5/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[73] Hipopotamo",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -903.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 10,
+    "ops_today": 12,
     "wins_today": 1,
-    "inv_today": 49.0,
+    "inv_today": 55.0,
     "cob_today": 60.0,
-    "pnl_today": 11.0,
-    "win_rate_today": 10.0
+    "pnl_today": 5.0,
+    "win_rate_today": 8.3
   }
 }
