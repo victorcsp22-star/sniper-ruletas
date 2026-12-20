@@ -51,14 +51,92 @@
       "pnl": -5.0,
       "saldo": -868.0,
       "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "12:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#30 CAIMÁN [P:8/10], #41 CANGURO [P:8/10], #3 CIEMPIÉS [P:8/10], #5 LEÓN [P:8/10], #33 PESCADO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[4] Alacrán",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -873.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "1:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#45 GARZA [P:8/10], #00 BALLENA [P:8/10], #42 TUCÁN [P:8/10], #10 TIGRE [P:8/10], #17 PAVO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[41] Canguro",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -878.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "2:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#24 IGUANA [P:8/10], #50 CANARIO [P:8/10], #45 GARZA [P:8/10], #30 CAIMÁN [P:8/10]",
+      "cands_count": 4,
+      "total_bet": 4.0,
+      "resultado": "[16] Oso",
+      "cobrado": 0.0,
+      "pnl": -4.0,
+      "saldo": -882.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "3:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#00 BALLENA [P:7/10], #51 PELICANO [P:7/10], #39 LECHUZA [P:7/10], #18 BURRO [P:7/10], #8 RATÓN [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[44] Chiguire",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -887.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "12:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#73 HIPOPÓTAMO [P:8/10], #34 VENADO [P:8/10], #57 PATO [P:8/10], #2 TORO [P:8/10], #24 IGUANA [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[63] Cangrejo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -892.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-20",
+      "hora": "1:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#13 MONO [P:8/10], #5 LEÓN [P:8/10], #64 GAVILÁN [P:8/10], #21 GALLO [P:8/10], #18 BURRO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[31] Lapa",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -897.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 4,
+    "ops_today": 10,
     "wins_today": 1,
-    "inv_today": 20.0,
+    "inv_today": 49.0,
     "cob_today": 60.0,
-    "pnl_today": 40.0,
-    "win_rate_today": 25.0
+    "pnl_today": 11.0,
+    "win_rate_today": 10.0
   }
 }
