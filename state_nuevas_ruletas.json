@@ -1,5 +1,5 @@
 {
-  "bankroll": -908.0,
+  "bankroll": -868.0,
   "initial_bankroll": 200.0,
   "total_withdrawn": 773.0,
   "peak_bankroll": 289.0,
@@ -63,23 +63,44 @@
     "Loto Chaima": {
       "ruleta": "Loto Chaima",
       "candidatos": [
-        "0",
-        "14",
-        "38",
-        "40",
-        "27"
+        "30",
+        "41",
+        "3",
+        "5",
+        "33"
       ],
-      "candidatos_str": "#0 DELFÍN [P:7/10], #14 PALOMA [P:7/10], #38 BÚFALO [P:7/10], #40 AVISPA [P:7/10], #27 PERRO [P:7/10]",
+      "candidatos_str": "#30 CAIMÁN [P:8/10], #41 CANGURO [P:8/10], #3 CIEMPIÉS [P:8/10], #5 LEÓN [P:8/10], #33 PESCADO [P:8/10]",
       "total_cands": 5,
       "stake_unit": 1.0,
       "total_stake": 5.0,
       "posible_premio": 60.0,
       "payout": 60.0,
-      "peso_agente": 7,
-      "peso_label": "P:7/10",
-      "smart_label": "🎯 Canasta Rezagados [P:7/10]",
-      "last_salido_str": "#2 Toro (7:00 PM)",
-      "created_at": "2026-12-20 12:08:36 AM"
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#31 Lapa (11:00 AM)",
+      "created_at": "2026-12-20 03:50:16 PM"
+    },
+    "Gatazo": {
+      "ruleta": "Gatazo",
+      "candidatos": [
+        "73",
+        "34",
+        "57",
+        "2",
+        "24"
+      ],
+      "candidatos_str": "#73 HIPOPÓTAMO [P:8/10], #34 VENADO [P:8/10], #57 PATO [P:8/10], #2 TORO [P:8/10], #24 IGUANA [P:8/10]",
+      "total_cands": 5,
+      "stake_unit": 1.0,
+      "total_stake": 5.0,
+      "posible_premio": 60.0,
+      "payout": 60.0,
+      "peso_agente": 8,
+      "peso_label": "P:8/10",
+      "smart_label": "🎯 Canasta Rezagados [P:8/10]",
+      "last_salido_str": "#25 Gallina (11:40 AM)",
+      "created_at": "2026-12-20 03:50:16 PM"
     }
   },
   "effective_kelly": 0.1125,
