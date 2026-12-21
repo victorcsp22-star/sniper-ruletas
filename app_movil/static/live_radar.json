@@ -12,32 +12,16 @@
       5,
       6
     ],
-    "racha": 11,
+    "racha": 17,
     "misses": 7,
-    "is_active": false,
+    "is_active": true,
     "candidatos": [
       {
-        "numero": "2",
-        "animal": "TORO"
-      },
-      {
-        "numero": "19",
-        "animal": "CHIVO"
-      },
-      {
-        "numero": "16",
-        "animal": "OSO"
-      },
-      {
-        "numero": "30",
-        "animal": "CAIMÁN"
-      },
-      {
-        "numero": "42",
-        "animal": "TUCÁN"
+        "numero": "6",
+        "animal": "RANA"
       }
     ],
-    "ultimo_str": "#9 Águila (7:00 PM)"
+    "ultimo_str": "#26 Vaca (1:00 PM)"
   },
   "Gatazo": {
     "title": "Gatazo",
@@ -51,31 +35,31 @@
       9,
       10
     ],
-    "racha": 8,
-    "misses": 7,
+    "racha": 12,
+    "misses": 9,
     "is_active": false,
     "candidatos": [
       {
-        "numero": "52",
-        "animal": "PULPO"
+        "numero": "56",
+        "animal": "TIBURÓN"
       },
       {
-        "numero": "00",
-        "animal": "BALLENA"
+        "numero": "34",
+        "animal": "VENADO"
       },
       {
-        "numero": "3",
-        "animal": "CIEMPIÉS"
+        "numero": "40",
+        "animal": "AVISPA"
       },
       {
-        "numero": "6",
-        "animal": "RANA"
+        "numero": "24",
+        "animal": "IGUANA"
       },
       {
-        "numero": "32",
-        "animal": "ARDILLA"
+        "numero": "21",
+        "animal": "GALLO"
       }
     ],
-    "ultimo_str": "#0 Delfin (7:40 PM)"
+    "ultimo_str": "#38 Bufalo (12:40 PM)"
   }
 }
