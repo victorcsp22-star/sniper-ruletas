@@ -64,14 +64,53 @@
       "pnl": -5.0,
       "saldo": -965.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "3:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#3 CIEMPIÉS [P:7/10], #72 GORILA [P:7/10], #56 TIBURÓN [P:7/10], #5 LEÓN [P:7/10], #6 RANA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[56] Tiburon",
+      "cobrado": 60.0,
+      "pnl": 55.0,
+      "saldo": -910.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "5:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#10 TIGRE [P:10/10], #42 TUCÁN [P:10/10], #24 IGUANA [P:10/10], #52 PULPO [P:10/10], #45 GARZA [P:10/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[42] Tucan",
+      "cobrado": 60.0,
+      "pnl": 55.0,
+      "saldo": -855.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-22",
+      "hora": "7:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#34 VENADO [P:10/10], #0 DELFÍN [P:10/10], #15 ZORRO [P:10/10], #54 GRILLO [P:10/10], #26 VACA [P:10/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[64] Gavilan",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -860.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 5,
-    "wins_today": 0,
-    "inv_today": 17.0,
-    "cob_today": 0.0,
-    "pnl_today": -17.0,
-    "win_rate_today": 0.0
+    "ops_today": 8,
+    "wins_today": 2,
+    "inv_today": 32.0,
+    "cob_today": 120.0,
+    "pnl_today": 88.0,
+    "win_rate_today": 25.0
   }
 }
