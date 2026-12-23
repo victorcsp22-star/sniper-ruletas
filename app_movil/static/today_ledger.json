@@ -1,11 +1,25 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-12-23",
+      "hora": "12:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#38 BÚFALO [P:9/10], #73 HIPOPÓTAMO [P:9/10], #51 PELICANO [P:9/10], #3 CIEMPIÉS [P:9/10], #42 TUCÁN [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[69] Conejo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -865.0,
+      "emoji": "🐯"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
+    "ops_today": 1,
     "wins_today": 0,
-    "inv_today": 0.0,
+    "inv_today": 5.0,
     "cob_today": 0.0,
-    "pnl_today": 0.0,
+    "pnl_today": -5.0,
     "win_rate_today": 0.0
   }
 }
