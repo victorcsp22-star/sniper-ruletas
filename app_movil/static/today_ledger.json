@@ -12,14 +12,53 @@
       "pnl": -5.0,
       "saldo": -865.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "5:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#6 RANA [P:3/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[50] Canario",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -866.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "3:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#8 RATÓN [P:8/10], #45 GARZA [P:8/10], #47 PAVO REAL [P:8/10], #12 CABALLO [P:8/10], #5 LEÓN [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[53] Caracol",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -871.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-23",
+      "hora": "4:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#00 BALLENA [P:8/10], #42 TUCÁN [P:8/10], #72 GORILA [P:8/10], #34 VENADO [P:8/10], #32 ARDILLA [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[12] Caballo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -876.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 1,
+    "ops_today": 4,
     "wins_today": 0,
-    "inv_today": 5.0,
+    "inv_today": 16.0,
     "cob_today": 0.0,
-    "pnl_today": -5.0,
+    "pnl_today": -16.0,
     "win_rate_today": 0.0
   }
 }
