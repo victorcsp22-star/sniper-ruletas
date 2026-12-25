@@ -1,51 +1,11 @@
 {
-  "items": [
-    {
-      "fecha": "2026-12-24",
-      "hora": "10:40 AM",
-      "ruleta": "Gatazo",
-      "candidatos": "#23 CEBRA [P:7/10], #25 GALLINA [P:7/10], #56 TIBURÓN [P:7/10], #34 VENADO [P:7/10], #32 ARDILLA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[18] Burro",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -886.0,
-      "emoji": "🐯"
-    },
-    {
-      "fecha": "2026-12-24",
-      "hora": "12:40 PM",
-      "ruleta": "Gatazo",
-      "candidatos": "#51 PELICANO [P:7/10], #73 HIPOPÓTAMO [P:7/10], #00 BALLENA [P:7/10], #42 TUCÁN [P:7/10], #72 GORILA [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[12] Caballo",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -891.0,
-      "emoji": "🐯"
-    },
-    {
-      "fecha": "2026-12-24",
-      "hora": "1:40 PM",
-      "ruleta": "Gatazo",
-      "candidatos": "#0 DELFÍN [P:7/10], #53 CARACOL [P:7/10], #69 CONEJO [P:7/10], #25 GALLINA [P:7/10], #38 BÚFALO [P:7/10]",
-      "cands_count": 5,
-      "total_bet": 5.0,
-      "resultado": "[73] Hipopotamo",
-      "cobrado": 0.0,
-      "pnl": -5.0,
-      "saldo": -896.0,
-      "emoji": "🐯"
-    }
-  ],
+  "items": [],
   "summary": {
-    "ops_today": 3,
+    "ops_today": 0,
     "wins_today": 0,
-    "inv_today": 15.0,
+    "inv_today": 0.0,
     "cob_today": 0.0,
-    "pnl_today": -15.0,
+    "pnl_today": 0.0,
     "win_rate_today": 0.0
   }
 }
