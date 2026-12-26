@@ -77,14 +77,53 @@
       "pnl": -5.0,
       "saldo": -936.0,
       "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "3:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#52 PULPO [P:7/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[34] Venado",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -937.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "4:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#25 GALLINA [P:7/10], #3 CIEMPIÉS [P:7/10], #24 IGUANA [P:7/10], #0 DELFÍN [P:7/10], #31 LAPA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[29] Elefante",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -942.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-26",
+      "hora": "5:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#7 PERICO [P:7/10], #24 IGUANA [P:7/10], #26 VACA [P:7/10], #45 GARZA [P:7/10], #13 MONO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[23] Cebra",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -947.0,
+      "emoji": "🐯"
     }
   ],
   "summary": {
-    "ops_today": 6,
+    "ops_today": 9,
     "wins_today": 0,
-    "inv_today": 30.0,
+    "inv_today": 41.0,
     "cob_today": 0.0,
-    "pnl_today": -30.0,
+    "pnl_today": -41.0,
     "win_rate_today": 0.0
   }
 }
