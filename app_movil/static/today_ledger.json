@@ -1,11 +1,64 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-12-27",
+      "hora": "3:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#53 CARACOL [P:4/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[13] Mono",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -949.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "11:40 AM",
+      "ruleta": "Gatazo",
+      "candidatos": "#42 TUCÁN [P:7/10], #54 GRILLO [P:7/10], #26 VACA [P:7/10], #19 CHIVO [P:7/10], #45 GARZA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[14] Paloma",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -954.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "12:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#10 TIGRE [P:7/10], #12 CABALLO [P:7/10], #25 GALLINA [P:7/10], #72 GORILA [P:7/10], #19 CHIVO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[60] Camaleon",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -959.0,
+      "emoji": "🐯"
+    },
+    {
+      "fecha": "2026-12-27",
+      "hora": "3:40 PM",
+      "ruleta": "Gatazo",
+      "candidatos": "#18 BURRO [P:7/10], #29 ELEFANTE [P:7/10], #13 MONO [P:7/10], #73 HIPOPÓTAMO [P:7/10], #10 TIGRE [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[64] Gavilan",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -964.0,
+      "emoji": "🐯"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
+    "ops_today": 4,
     "wins_today": 0,
-    "inv_today": 0.0,
+    "inv_today": 16.0,
     "cob_today": 0.0,
-    "pnl_today": 0.0,
+    "pnl_today": -16.0,
     "win_rate_today": 0.0
   }
 }
