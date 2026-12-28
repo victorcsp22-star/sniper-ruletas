@@ -51,31 +51,31 @@
       9,
       10
     ],
-    "racha": 0,
+    "racha": 1,
     "misses": 0,
-    "is_active": false,
+    "is_active": true,
     "candidatos": [
+      {
+        "numero": "53",
+        "animal": "CARACOL"
+      },
+      {
+        "numero": "9",
+        "animal": "ÁGUILA"
+      },
+      {
+        "numero": "8",
+        "animal": "RATÓN"
+      },
+      {
+        "numero": "10",
+        "animal": "TIGRE"
+      },
       {
         "numero": "73",
         "animal": "HIPOPÓTAMO"
-      },
-      {
-        "numero": "1",
-        "animal": "CARNERO"
-      },
-      {
-        "numero": "42",
-        "animal": "TUCÁN"
-      },
-      {
-        "numero": "7",
-        "animal": "PERICO"
-      },
-      {
-        "numero": "57",
-        "animal": "PATO"
       }
     ],
-    "ultimo_str": "#25 Gallina (6:40 PM)"
+    "ultimo_str": "#3 Cienpies (7:40 PM)"
   }
 }
