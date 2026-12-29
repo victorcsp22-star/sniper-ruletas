@@ -29,12 +29,12 @@
         "animal": "PAVO"
       },
       {
-        "numero": "35",
-        "animal": "JIRAFA"
-      },
-      {
         "numero": "5",
         "animal": "LEÓN"
+      },
+      {
+        "numero": "35",
+        "animal": "JIRAFA"
       }
     ],
     "ultimo_str": "#54 Grillo (5:00 PM)"
@@ -51,31 +51,27 @@
       9,
       10
     ],
-    "racha": 2,
-    "misses": 4,
-    "is_active": true,
+    "racha": 5,
+    "misses": 6,
+    "is_active": false,
     "candidatos": [
       {
-        "numero": "26",
-        "animal": "VACA"
+        "numero": "13",
+        "animal": "MONO"
       },
       {
-        "numero": "25",
-        "animal": "GALLINA"
+        "numero": "69",
+        "animal": "CONEJO"
       },
       {
-        "numero": "23",
-        "animal": "CEBRA"
+        "numero": "10",
+        "animal": "TIGRE"
       },
       {
-        "numero": "53",
-        "animal": "CARACOL"
-      },
-      {
-        "numero": "18",
-        "animal": "BURRO"
+        "numero": "73",
+        "animal": "HIPOPÓTAMO"
       }
     ],
-    "ultimo_str": "#56 Tiburon (4:40 PM)"
+    "ultimo_str": "#12 Caballo (7:40 PM)"
   }
 }
