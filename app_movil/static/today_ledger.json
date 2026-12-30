@@ -51,14 +51,92 @@
       "pnl": -5.0,
       "saldo": -959.0,
       "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "12:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#28 ZAMURO [P:7/10], #17 PAVO [P:7/10], #22 CAMELLO [P:7/10], #55 OSO HORMIGUERO [P:7/10], #13 MONO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[51] Pelícano",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -964.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "1:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#24 IGUANA [P:7/10], #26 VACA [P:7/10], #9 ÁGUILA [P:7/10], #45 GARZA [P:7/10], #25 GALLINA [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[26] Vaca",
+      "cobrado": 60.0,
+      "pnl": 55.0,
+      "saldo": -909.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "2:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#6 RANA [P:10/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[18] Burro",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -910.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "3:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#9 ÁGUILA [P:9/10], #3 CIEMPIÉS [P:9/10], #5 LEÓN [P:9/10], #1 CARNERO [P:9/10], #52 PULPO [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[37] Tortuga",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -915.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "4:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#38 BÚFALO [P:9/10], #00 BALLENA [P:9/10], #54 GRILLO [P:9/10], #42 TUCÁN [P:9/10], #53 CARACOL [P:9/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[54] Grillo",
+      "cobrado": 60.0,
+      "pnl": 55.0,
+      "saldo": -860.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "5:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#7 PERICO [P:10/10], #30 CAIMÁN [P:10/10], #36 CULEBRA [P:10/10], #3 CIEMPIÉS [P:10/10], #35 JIRAFA [P:10/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[24] Iguana",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -865.0,
+      "emoji": "🏹"
     }
   ],
   "summary": {
-    "ops_today": 4,
-    "wins_today": 0,
-    "inv_today": 20.0,
-    "cob_today": 0.0,
-    "pnl_today": -20.0,
-    "win_rate_today": 0.0
+    "ops_today": 10,
+    "wins_today": 2,
+    "inv_today": 46.0,
+    "cob_today": 120.0,
+    "pnl_today": 74.0,
+    "win_rate_today": 20.0
   }
 }
