@@ -1,11 +1,64 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-12-30",
+      "hora": "8:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#38 BÚFALO [P:7/10], #16 OSO [P:7/10], #27 PERRO [P:7/10], #12 CABALLO [P:7/10], #4 ALACRÁN [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[43] Mariposa",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -944.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "9:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#47 PAVO REAL [P:7/10], #7 PERICO [P:7/10], #44 CHIGÜIRE [P:7/10], #29 ELEFANTE [P:7/10], #15 ZORRO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[19] Chivo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -949.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "10:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#45 GARZA [P:7/10], #0 DELFÍN [P:7/10], #8 RATÓN [P:7/10], #33 PESCADO [P:7/10], #29 ELEFANTE [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[39] Lechuza",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -954.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-30",
+      "hora": "11:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#3 CIEMPIÉS [P:7/10], #52 PULPO [P:7/10], #7 PERICO [P:7/10], #36 CULEBRA [P:7/10], #47 PAVO REAL [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[10] Tigre",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -959.0,
+      "emoji": "🏹"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
+    "ops_today": 4,
     "wins_today": 0,
-    "inv_today": 0.0,
+    "inv_today": 20.0,
     "cob_today": 0.0,
-    "pnl_today": 0.0,
+    "pnl_today": -20.0,
     "win_rate_today": 0.0
   }
 }
