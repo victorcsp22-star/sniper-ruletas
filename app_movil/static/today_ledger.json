@@ -1,11 +1,77 @@
 {
-  "items": [],
+  "items": [
+    {
+      "fecha": "2026-12-31",
+      "hora": "8:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#2 TORO [P:8/10], #34 VENADO [P:8/10], #10 TIGRE [P:8/10], #50 CANARIO [P:8/10], #16 OSO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[33] Pescado",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -880.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-31",
+      "hora": "9:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#14 PALOMA [P:8/10], #35 JIRAFA [P:8/10], #32 ARDILLA [P:8/10], #26 VACA [P:8/10], #15 ZORRO [P:8/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[17] Pavo",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -885.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-31",
+      "hora": "10:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#42 TUCÁN [P:8/10]",
+      "cands_count": 1,
+      "total_bet": 1.0,
+      "resultado": "[51] Pelícano",
+      "cobrado": 0.0,
+      "pnl": -1.0,
+      "saldo": -886.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-31",
+      "hora": "11:00 AM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#32 ARDILLA [P:7/10], #44 CHIGÜIRE [P:7/10], #2 TORO [P:7/10], #48 PUERCOESPÍN [P:7/10], #1 CARNERO [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[10] Tigre",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -891.0,
+      "emoji": "🏹"
+    },
+    {
+      "fecha": "2026-12-31",
+      "hora": "1:00 PM",
+      "ruleta": "Loto Chaima",
+      "candidatos": "#29 ELEFANTE [P:7/10], #41 CANGURO [P:7/10], #34 VENADO [P:7/10], #48 PUERCOESPÍN [P:7/10], #47 PAVO REAL [P:7/10]",
+      "cands_count": 5,
+      "total_bet": 5.0,
+      "resultado": "[36] Culebra",
+      "cobrado": 0.0,
+      "pnl": -5.0,
+      "saldo": -896.0,
+      "emoji": "🏹"
+    }
+  ],
   "summary": {
-    "ops_today": 0,
+    "ops_today": 5,
     "wins_today": 0,
-    "inv_today": 0.0,
+    "inv_today": 21.0,
     "cob_today": 0.0,
-    "pnl_today": 0.0,
+    "pnl_today": -21.0,
     "win_rate_today": 0.0
   }
 }
